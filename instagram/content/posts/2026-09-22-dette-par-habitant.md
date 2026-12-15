@@ -3,7 +3,7 @@
 ## Métadonnées
 
 - **post_id** : 2026-09-22-dette-par-habitant
-- **Date prévue** : 2026-09-22 18:30
+- **Date prévue** : 2026-10-09 18:30 *(reprogrammé — le 22/09 est pris par un post d'actualité plus chaud : [2026-09-22-cout-interets-dette-2026](2026-09-22-cout-interets-dette-2026.md))*
 - **Format** : carousel (7 slides)
 - **Pilier** : dette
 - **Série** : ca-represente-quoi

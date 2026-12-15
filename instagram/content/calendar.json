@@ -2,9 +2,9 @@
   {
     "date": "2026-09-22",
     "time": "18:30",
-    "post_id": "2026-09-22-dette-par-habitant",
+    "post_id": "2026-09-22-cout-interets-dette-2026",
     "format": "carousel",
-    "status": "researching"
+    "status": "ready"
   },
   {
     "date": "2026-09-25",
@@ -33,5 +33,12 @@
     "post_id": "2026-10-06-france-vs-allemagne-dette",
     "format": "carousel",
     "status": "idea"
+  },
+  {
+    "date": "2026-10-09",
+    "time": "18:30",
+    "post_id": "2026-09-22-dette-par-habitant",
+    "format": "carousel",
+    "status": "researching"
   }
 ]

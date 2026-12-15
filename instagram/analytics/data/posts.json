@@ -20,7 +20,34 @@
     ],
     "instagram_url": null,
     "status": "planned",
-    "notes": "Premier post de la série. Chiffre clé : 3 536,1 Md€ / 68,4 M hab = 51 700 €."
+    "notes": "Premier post de la série. Chiffre clé : 3 536,1 Md€ / 68,4 M hab = 51 700 €. Reprogrammé du 22/09 au 09/10 (calendar.json) au profit d'un post d'actualité plus chaud le 22/09."
+  },
+  {
+    "post_id": "2026-09-22-cout-interets-dette-2026",
+    "published_at": null,
+    "format": "carousel",
+    "pillar": "dette",
+    "series": "le-chiffre-du-jour",
+    "topic": "charge-interets-dette-2026",
+    "title": "77,4 milliards d'euros, rien que pour les intérêts",
+    "hook": "Bonne nouvelle : il existe un poste de dépense publique qui dépasse chaque année ses objectifs de croissance.",
+    "hook_type": "comparison",
+    "cta_type": "save",
+    "objective": "saves_and_follows",
+    "news_or_evergreen": "news",
+    "slides": 8,
+    "reel_duration_seconds": null,
+    "hypothesis": "Comparer la charge des intérêts de la dette à un budget concret et familier (l'école) génère plus de sauvegardes et de partages qu'une présentation en % du PIB.",
+    "sources": [
+      {"label": "Cour des comptes — Rapport sur la situation et les perspectives des finances publiques", "url": "https://www.ccomptes.fr/", "date": "2026-06-25"},
+      {"label": "Amélie de Montchalin, interview Le Parisien", "url": "https://www.leparisien.fr/", "date": "2026-09-21"},
+      {"label": "Sénat — rapport PLF 2026, mission Enseignement scolaire", "url": "https://www.senat.fr/rap/l25-139-31/", "date": "2026-10"},
+      {"label": "Sénat — rapport PLF 2026, mission Engagements financiers de l'État", "url": "https://www.senat.fr/rap/l25-139-31/", "date": "2026-10"},
+      {"label": "INSEE — Comptes nationaux trimestriels, dette Maastricht T1 2025 vs T1 2026", "url": "https://www.insee.fr/fr/statistiques/9010340", "date": "2026-06-25"}
+    ],
+    "instagram_url": null,
+    "status": "ready",
+    "notes": "Sujet d'actualité (Cour des comptes / interview Montchalin, 19-21/09). Remplace le post evergreen initialement prévu le 22/09, reprogrammé au 09/10. Vérifier avant publication : l'écart 77,4 Md€ (juin) vs >80 Md€ (déclaration sept.) est présenté comme une actualisation, pas une contradiction. Slide 2 ajouté (format mème, photo réelle) : +2 788 €/hab (INSEE T1 2025 vs T1 2026) ; contient une pique partisane (\"l'état socialiste\") assumée comme exception ponctuelle à la règle de neutralité du compte — voir fichier .md, section Risques/nuances."
   },
   {
     "post_id": "2026-09-25-qui-detient-la-dette",
