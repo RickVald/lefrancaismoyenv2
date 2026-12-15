@@ -1,0 +1,521 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Le programme de David Lisnard 2027 : mesures phares, combien ça coûte ?</title>
+  <meta name="description" content="David Lisnard (Nouvelle Énergie) : 80 Md€ d'économies, 450 000 postes publics en moins, −120 Md€ de cotisations, retraite par capitalisation, immigration par quotas. Mesures annoncées, ordres de grandeur et sondages (13,5-17,5 % en décembre 2026).">
+  <link rel="canonical" href="https://le-francais-moyen.com/programmes/lisnard-2027/">
+  <link rel="alternate" hreflang="fr" href="https://le-francais-moyen.com/programmes/lisnard-2027/">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Le programme de David Lisnard 2027 : mesures phares, combien ça coûte ?">
+  <meta property="og:description" content="David Lisnard (Nouvelle Énergie) : 80 Md€ d'économies, 450 000 postes publics en moins, −120 Md€ de cotisations, retraite par capitalisation, immigration par quotas. Mesures annoncées, ordres de grandeur et sondages (13,5-17,5 % en décembre 2026).">
+  <meta property="og:url" content="https://le-francais-moyen.com/programmes/lisnard-2027/">
+  <meta property="og:image" content="https://le-francais-moyen.com/assets/img/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://le-francais-moyen.com/assets/img/og-image.png">
+  <meta property="article:published_time" content="2026-12-15T12:00:00+01:00">
+  <meta property="article:modified_time" content="2026-12-15T12:00:00+01:00">
+  <link rel="icon" type="image/svg+xml" href="/assets/img/favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/img/favicon.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/img/apple-touch-icon.png">
+  <link rel="stylesheet" href="../../assets/css/styles.css?v=22">
+  <style>
+    /* ── Hero ───────────────────────────────────────────────────── */
+    .rn-hero{text-align:center;padding:52px 24px 40px;background:radial-gradient(ellipse at 50% 0%,rgba(0,35,149,.12) 0%,transparent 65%)}
+    .rn-big{font-size:clamp(3rem,10vw,6rem);font-weight:900;letter-spacing:-.06em;color:#3b82f6;line-height:1;margin:8px 0 4px}
+
+    /* ── KPI grid ──────────────────────────────────────────────── */
+    .rn-kpi{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:14px;margin:24px 0}
+    .rn-kpi-card{padding:20px;border-radius:16px;background:var(--card);border:1px solid var(--border);text-align:center}
+    .rn-kpi-card .val{font-size:1.8rem;font-weight:900;letter-spacing:-.04em;display:block;margin-bottom:4px}
+    .rn-kpi-card .lbl{font-size:.72rem;color:var(--muted);line-height:1.5}
+
+    /* ── Section wrappers ──────────────────────────────────────── */
+    .rn-section{margin:48px 0}
+    .rn-h2{font-size:1.3rem;font-weight:800;color:#f5f5f5;margin:0 0 6px}
+    .rn-sub{font-size:.88rem;color:var(--muted);margin:0 0 20px;line-height:1.6}
+
+    /* ── Charts ────────────────────────────────────────────────── */
+    .rn-chart-wrap{background:rgba(0,0,0,.18);border:1px solid var(--border);border-radius:14px;padding:16px 8px;overflow-x:auto}
+    .rn-chart-wrap svg{display:block;width:100%;height:auto}
+    .rn-src{font-size:.72rem;color:var(--muted);margin-top:8px;text-align:right}
+
+    /* ── Mesure cards ──────────────────────────────────────────── */
+    .rn-waves-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px;margin:20px 0}
+    .rn-wave-card{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:14px 16px}
+    .rn-wave-period{font-size:.72rem;font-weight:800;text-transform:uppercase;letter-spacing:.07em;color:var(--muted);margin-bottom:5px}
+    .rn-wave-total{font-size:1.4rem;font-weight:900;letter-spacing:-.03em}
+    .rn-wave-desc{font-size:.78rem;color:var(--muted);margin-top:4px;line-height:1.5}
+
+    /* ── Note / verdict boxes ──────────────────────────────────── */
+    .rn-methodo{background:rgba(59,130,246,.05);border:1px solid rgba(59,130,246,.25);border-left:3px solid #3b82f6;border-radius:12px;padding:18px 20px;margin:24px 0}
+    .rn-methodo-title{font-size:.82rem;font-weight:800;color:#3b82f6;text-transform:uppercase;letter-spacing:.06em;margin-bottom:10px}
+    .rn-verdict{background:rgba(246,195,67,.06);border:1px solid rgba(246,195,67,.25);border-radius:12px;padding:16px 20px;margin:24px 0}
+    .rn-note{background:rgba(167,139,250,.05);border:1px solid rgba(167,139,250,.2);border-radius:12px;padding:14px 18px;margin:16px 0;font-size:.82rem;color:var(--muted);line-height:1.7}
+    .rn-note strong{color:#c4b5fd}
+    .rn-alert{background:rgba(251,146,60,.05);border:1px solid rgba(251,146,60,.25);border-left:3px solid #fb923c;border-radius:12px;padding:16px 20px;margin:24px 0}
+    .rn-alert-title{font-size:.82rem;font-weight:800;color:#fb923c;text-transform:uppercase;letter-spacing:.06em;margin-bottom:8px}
+
+    /* ── Legend rows ───────────────────────────────────────────── */
+    .rn-legend{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:12px}
+    .rn-legend-item{display:flex;align-items:center;gap:6px;font-size:.78rem;color:var(--muted)}
+    .rn-legend-dot{width:12px;height:12px;border-radius:3px;flex-shrink:0}
+
+    @media(max-width:580px){
+      .rn-big{font-size:clamp(2.5rem,14vw,4rem)}
+      .rn-chart-wrap{padding:10px 4px}
+    }
+  
+    .ln-hero{text-align:center;padding:52px 24px 40px;background:radial-gradient(ellipse at 50% 0%,rgba(245,158,11,.12) 0%,transparent 65%)}
+    .ln-big{font-size:clamp(3rem,10vw,6rem);font-weight:900;letter-spacing:-.06em;color:#F59E0B;line-height:1;margin:8px 0 4px}
+    .ln-timeline{display:grid;gap:10px}
+    .ln-timeline>div{display:grid;grid-template-columns:110px 1fr;gap:14px;padding:12px 16px;background:var(--card);border:1px solid var(--border);border-radius:10px;font-size:.85rem;line-height:1.6;color:var(--muted)}
+    .ln-timeline span{font-weight:800;color:#F59E0B;font-size:.8rem;text-transform:uppercase;letter-spacing:.04em}
+    .ln-pill{display:inline-flex;align-items:center;gap:5px;background:rgba(245,158,11,.08);border:1px solid rgba(245,158,11,.25);border-radius:20px;padding:6px 14px;font-size:.8rem;color:#F59E0B;text-decoration:none}
+    .faq-item{border:1px solid var(--border);border-radius:14px;margin-bottom:10px;overflow:hidden}
+    .faq-q{width:100%;background:rgba(255,255,255,.04);border:none;color:var(--text);font-size:.9rem;font-weight:800;padding:16px 20px;text-align:left;cursor:pointer;display:flex;justify-content:space-between;gap:12px}
+    .faq-q:hover{background:rgba(255,255,255,.07)}
+    .faq-chevron{font-size:.75rem;color:var(--muted);flex-shrink:0;transition:transform .2s}
+    .faq-q[aria-expanded="true"] .faq-chevron{transform:rotate(180deg)}
+    .faq-a{display:none;padding:0 20px 16px;font-size:.85rem;color:var(--muted);line-height:1.7}
+    .faq-a.open{display:block}
+    @media(max-width:580px){.ln-timeline>div{grid-template-columns:1fr;gap:4px}}
+  </style>
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Accueil",
+          "item": "https://le-francais-moyen.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Élections",
+          "item": "https://le-francais-moyen.com/elections/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Programme Lisnard 2027",
+          "item": "https://le-francais-moyen.com/programmes/lisnard-2027/"
+        }
+      ]
+    },
+    {
+      "@type": "Article",
+      "headline": "Le programme de David Lisnard 2027 : mesures phares, combien ça coûte ?",
+      "datePublished": "2026-12-15",
+      "dateModified": "2026-12-15",
+      "inLanguage": "fr-FR",
+      "mainEntityOfPage": "https://le-francais-moyen.com/programmes/lisnard-2027/",
+      "about": {
+        "@type": "Person",
+        "name": "David Lisnard",
+        "jobTitle": "Maire de Cannes",
+        "birthDate": "1969-02-02"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Le Français Moyen",
+        "url": "https://le-francais-moyen.com/"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Quel est le programme de David Lisnard pour 2027 ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Au 15 décembre 2026, David Lisnard n'a pas publié de programme complet. Ses mesures annoncées : 80 milliards d'euros d'économies la première année pleine puis environ 200 milliards par an, 450 000 postes publics en moins, baisse de 120 milliards d'euros des cotisations sociales et de 40 milliards des impôts de production, un étage de retraite par capitalisation obligatoire, une immigration par quotas, la suppression des ARS et 20 000 places de prison."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Quel parti soutient David Lisnard ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "David Lisnard est candidat de Nouvelle Énergie, le mouvement qu'il préside. Il a quitté Les Républicains le 25 mars 2026, faute de primaire ouverte à droite ; LR a désigné Bruno Retailleau le 19 avril 2026."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Combien fait David Lisnard dans les sondages ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Dans les six sondages publiés du 3 au 11 décembre 2026, David Lisnard obtient 13,5 à 17,5 % au premier tour, en troisième position derrière Marine Le Pen (29,5-34 %) et Jean-Luc Mélenchon (17-19,5 %). Il était à 6-7 % mi-octobre 2026."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "David Lisnard a-t-il une expérience gouvernementale ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Non. Il n'a jamais été ministre ni parlementaire. Il est maire de Cannes depuis 2014 et président de l'Association des maires de France depuis 2021."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <a class="skip" href="#contenu">Aller au contenu</a>
+  <header>
+    <div class="nav">
+      <a href="/" class="brand"><div class="logo">FM</div>Le Français Moyen</a>
+      <nav aria-label="Navigation principale">
+        <ul>
+          <li class="has-dropdown">
+            <button class="nav-drop-btn" data-nav="analyses" aria-haspopup="true">Analyses <span class="nav-caret">&#9660;</span></button>
+            <ul class="dropdown" role="menu">
+              <li class="drop-group-label">&#x1F4B0; Finances &amp; fiscalit&#xE9;</li>
+              <li><a href="/budget/">&#x1F4CB; Budget de l'&#xC9;tat</a></li>
+              <li><a href="/dette/">&#x23F1;&#xFE0F; Dette en direct</a></li>
+              <li><a href="/csg/">&#x1F4B6; CSG</a></li>
+              <li><a href="/tva/">&#x1F9FE; TVA</a></li>
+              <li><a href="/ir/">&#x1F4CB; Imp&#xF4;t sur le revenu</a></li>
+              <li><a href="/fiscalite/">&#x1F4CA; Histoire fiscale</a></li>
+              <li class="drop-group-sep"></li>
+              <li class="drop-group-label">&#x1F3DB; &#xC9;tat &amp; institutions</li>
+              <li><a href="/fonctionnaires/">&#x1F454; Fonctionnaires</a></li>
+              <li><a href="/normes/">&#x1F4DC; Millefeuille r&#xE9;glementaire</a></li>
+              <li><a href="/demographie/">&#x1F465; D&#xE9;mographie</a></li>
+              <li class="drop-group-sep"></li>
+              <li class="drop-group-label">&#x1F465; Social</li>
+              <li><a href="/retraites/">&#x1F474; Retraites</a></li>
+              <li><a href="/sante/">&#x1F3E5; Sant&#xE9;</a></li>
+              <li><a href="/education/">&#x1F4DA; &#xC9;ducation</a></li>
+              <li><a href="/logement/">&#x1F3E0; Logement</a></li>
+              <li class="drop-group-sep"></li>
+              <li class="drop-group-label">&#x26A1; &#xC9;conomie</li>
+              <li><a href="/industrie/">&#x1F3ED; D&#xE9;sindustrialisation</a></li>
+              <li><a href="/autoroutes/">&#x1F6E3;&#xFE0F; Autoroutes</a></li>
+              <li><a href="/ronds-points/">&#x1F535; Indice Rond-Point</a></li>
+            </ul>
+          </li>
+          <li><a href="/outils/">Outils</a></li>
+          <li><a href="/elections/">Élections</a></li>
+          <li><a href="/questions/">Questions</a></li>
+          <li><a href="/a-propos/">À propos</a></li>
+        </ul>
+      </nav>
+      <button class="nav-toggle" id="navToggle" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="navMobile"><span></span><span></span><span></span></button>
+      <a href="/" class="cta">← Accueil</a>
+    </div>
+  </header>
+  <div class="nav-mobile" id="navMobile" role="dialog" aria-label="Menu navigation" aria-modal="true">
+    <a href="/">&#x1F3E0; Tableau de bord</a>
+    <div class="nav-mobile-group-label">&#x1F4B0; Dette publique</div>
+    <a href="/dette/">&#x23F1;&#xFE0F; Compteur en direct</a>
+    <div class="nav-mobile-group-label">&#x1F4CA; Autres analyses</div>
+    <a href="/budget/">&#x1F4CB; Budget de l'&#xC9;tat</a>
+    <a href="/fonctionnaires/">&#x1F454; Fonctionnaires</a>
+    <a href="/retraites/">&#x1F474; Retraites</a>
+    <a href="/outils/">&#x1F9F0; Outils</a>
+    <a href="/elections/">&#x1F5F3;&#xFE0F; &#xC9;lections</a>
+    <a href="/questions/">&#x2753; Questions</a>
+    <a href="/a-propos/">&#xC0; propos</a>
+  </div>
+
+    <main id="contenu">
+    <!-- ═══ HERO ═══ -->
+    <div class="ln-hero">
+      <nav style="font-size:.85rem;color:var(--muted);margin-bottom:16px"><a href="/">Accueil</a> › <a href="/elections/">Élections</a> › <span>Programme Lisnard 2027</span></nav>
+      <div class="eyebrow">NOUVELLE ÉNERGIE · MESURES ANNONCÉES · SONDAGES · MIS À JOUR LE 15 DÉCEMBRE 2026</div>
+      <h1 style="font-size:clamp(1.6rem,3.5vw,2.6rem);margin:0 auto 4px;text-align:center">Le programme de David Lisnard en 2027 :<br>mesures phares, combien ça coûte ?</h1>
+      <p style="color:var(--muted);font-size:1.05rem;max-width:680px;margin:12px auto 20px;line-height:1.7">
+        Maire de Cannes et président de l'Association des maires de France, David Lisnard a quitté Les Républicains en mars 2026 pour se présenter sous l'étiquette <strong style="color:#F59E0B">Nouvelle Énergie</strong>. Libéral assumé, il promet <strong style="color:var(--text)">80 Md€ d'économies</strong> dès la première année, 450 000 postes publics en moins et une forte baisse des cotisations. Crédité de 7 % fin octobre, il atteint <strong style="color:var(--text)">13,5 à 17,5 %</strong> dans les sondages de décembre 2026, en 3<sup>e</sup> position.
+      </p>
+      <div class="ln-big">80 Md€</div>
+      <p style="color:var(--muted);font-size:.88rem;margin:8px 0 0">d'économies sur la dépense publique annoncées pour la 1<sup>re</sup> année pleine (2028)</p>
+    </div>
+
+    <div style="max-width:900px;margin:0 auto;padding:0 24px 80px">
+
+      <!-- ═══ KPI GRID ═══ -->
+      <div class="rn-kpi">
+        <div class="rn-kpi-card">
+          <span class="val" style="color:#F59E0B" id="lnPollVal">13,5-17,5 %</span>
+          <div class="lbl" id="lnPollLbl">Intentions de vote au 1<sup>er</sup> tour, sondages de décembre 2026 (3<sup>e</sup>)</div>
+        </div>
+        <div class="rn-kpi-card">
+          <span class="val" style="color:#f6c343">−450 000</span>
+          <div class="lbl">Postes d'agents publics en moins à la fin du quinquennat</div>
+        </div>
+        <div class="rn-kpi-card">
+          <span class="val" style="color:#4ade80">−120 Md€</span>
+          <div class="lbl">Baisse des cotisations sociales, présentée comme une hausse du salaire net</div>
+        </div>
+        <div class="rn-kpi-card">
+          <span class="val" style="color:#a78bfa">&lt; 50 %</span>
+          <div class="lbl">Objectif de dépense publique en part du PIB, en dix ans (environ 57 % en 2025)</div>
+        </div>
+      </div>
+
+      <!-- ═══ CADRE ═══ -->
+      <div class="rn-methodo">
+        <div class="rn-methodo-title">⚖️ Statut du programme au 15 décembre 2026</div>
+        <p style="margin:0 0 10px;font-size:.88rem;line-height:1.7">David Lisnard <strong style="color:var(--text)">n'a pas encore publié de programme présidentiel complet ni de chiffrage officiel</strong>. Les mesures ci-dessous proviennent de ses déclarations de campagne (meetings, interviews) et des propositions de son parti Nouvelle Énergie, telles que recensées par la presse (LCP, 14 décembre 2026 ; L'Hémicycle).</p>
+        <p style="margin:0;font-size:.88rem;line-height:1.7"><strong style="color:#ff6b6b">Honnêteté méthodologique :</strong> aucun institut indépendant (IFRAP, OFCE, Institut Montaigne) n'a encore chiffré ces mesures. Certains montants varient selon les sources : par exemple, les 80 Md€ d'économies sont présentés tantôt comme un objectif « dès la première année », tantôt comme un objectif pour 2028. Cette page sera mise à jour dès la publication du programme officiel.</p>
+      </div>
+
+      <!-- ═══ BIO ═══ -->
+      <div class="rn-section">
+        <div class="rn-h2">👤 Qui est David Lisnard ?</div>
+        <div class="rn-sub">Un élu local devenu candidat national, sans passage par le gouvernement ni le Parlement.</div>
+        <div class="ln-timeline">
+          <div><span>1969</span>Né le 2 février 1969 à Limoges (Haute-Vienne).</div>
+          <div><span>2014</span>Élu maire de Cannes (avril 2014). Réélu dès le 1<sup>er</sup> tour en 2020 (88 %) et en mars 2026 (81 %). Préside aussi l'agglomération Cannes Pays de Lérins.</div>
+          <div><span>2021</span>Lance au niveau national son mouvement <strong>Nouvelle Énergie</strong> (juin) et est élu président de l'Association des maires de France (novembre). Réélu à l'AMF en 2023 puis en novembre 2026.</div>
+          <div><span>Janv. 2025</span>Annonce qu'il sera « de la compétition » pour 2027 et réclame une primaire ouverte de la droite et du centre.</div>
+          <div><span>Mars 2026</span>Quitte Les Républicains (25 mars), jugeant le processus de désignation verrouillé. LR désigne Bruno Retailleau par un vote des adhérents le 19 avril 2026.</div>
+          <div><span>Sept.–déc. 2026</span>Campagne sous l'étiquette Nouvelle Énergie : annonce d'un plan de 80 Md€ d'économies, meeting à Lyon (13 décembre). Progression rapide dans les sondages à partir de novembre.</div>
+        </div>
+      </div>
+
+      <!-- ═══ MESURES ═══ -->
+      <div class="rn-section">
+        <div class="rn-h2">📋 Les mesures phares annoncées</div>
+        <div class="rn-sub">Sélection des engagements les plus structurants, avec les chiffres avancés par le candidat. Sources : LCP (14 décembre 2026), L'Hémicycle, déclarations de campagne.</div>
+        <div class="rn-waves-grid">
+          <div class="rn-wave-card">
+            <div class="rn-wave-period">DÉPENSE PUBLIQUE</div>
+            <div class="rn-wave-total" style="color:#F59E0B">−80 Md€ puis −200 Md€</div>
+            <div class="rn-wave-desc">Plan de réduction des dépenses de <strong>80 Md€</strong> la première année pleine (2028), porté à environ <strong>200 Md€ par an</strong> en fin de quinquennat. Objectif : ramener la dépense publique sous 50 % du PIB en dix ans.</div>
+          </div>
+          <div class="rn-wave-card">
+            <div class="rn-wave-period">FONCTION PUBLIQUE</div>
+            <div class="rn-wave-total" style="color:#f6c343">−450 000 postes</div>
+            <div class="rn-wave-desc">Réduction de 450 000 postes d'agents publics à la fin du quinquennat (sur environ 5,8 millions d'agents). Suppression des agences régionales de santé (ARS), dont les missions seraient transférées aux préfets.</div>
+          </div>
+          <div class="rn-wave-card">
+            <div class="rn-wave-period">TRAVAIL &amp; SALAIRES</div>
+            <div class="rn-wave-total" style="color:#4ade80">−120 Md€ de cotisations</div>
+            <div class="rn-wave-desc">Baisse de 120 Md€ des cotisations sociales, présentée comme une hausse du salaire net (« environ 400 € net de plus par mois en moyenne » selon le candidat), et baisse de 3 points de CSG sur les actifs.</div>
+          </div>
+          <div class="rn-wave-card">
+            <div class="rn-wave-period">ENTREPRISES</div>
+            <div class="rn-wave-total" style="color:#5dd6c5">−40 Md€ d'impôts de production</div>
+            <div class="rn-wave-desc">Baisse de 40 Md€ des impôts de production, avec suppression de la C3S et de la CVAE. Opposition à toute taxe exceptionnelle sur les profits.</div>
+          </div>
+          <div class="rn-wave-card">
+            <div class="rn-wave-period">RETRAITES</div>
+            <div class="rn-wave-total" style="color:#a78bfa">Capitalisation obligatoire</div>
+            <div class="rn-wave-desc">Maintien d'un socle par répartition, complété par un étage de capitalisation obligatoire, et minimum vieillesse porté à 1 000 €. Désindexation envisagée des pensions les plus élevées (seuil de 2 000 à 2 200 € selon les sources).</div>
+          </div>
+          <div class="rn-wave-card">
+            <div class="rn-wave-period">IMMIGRATION</div>
+            <div class="rn-wave-total" style="color:#3b82f6">Quotas, titres ÷ 8</div>
+            <div class="rn-wave-desc">Immigration « choisie par quota » qui diviserait par huit la délivrance de titres de séjour, fin du droit du sol automatique, rétention administrative jusqu'à 24 mois, suppression de l'AME. Révision de l'article 55 de la Constitution pour faire primer la souveraineté nationale sur les arrêts de la CEDH.</div>
+          </div>
+          <div class="rn-wave-card">
+            <div class="rn-wave-period">SÉCURITÉ &amp; JUSTICE</div>
+            <div class="rn-wave-total" style="color:#ff6b6b">+20 000 places de prison</div>
+            <div class="rn-wave-desc">Construction de 20 000 places de prison et doublement des effectifs des juridictions correctionnelles.</div>
+          </div>
+          <div class="rn-wave-card">
+            <div class="rn-wave-period">SANTÉ · ÉDUCATION · ÉNERGIE</div>
+            <div class="rn-wave-total" style="color:#e879f9">Liberté d'installation</div>
+            <div class="rn-wave-desc">Liberté d'installation des médecins ; hausse de 20 % des salaires enseignants en cinq ans sous conditions et suppression progressive de la carte scolaire ; prolongation des réacteurs nucléaires jusqu'à 60 ans.</div>
+          </div>
+        </div>
+        <div class="rn-src">Sources : LCP, « Retraites, immigration, santé… Que propose David Lisnard ? » (14 décembre 2026) · L'Hémicycle (fiche candidat, 14 décembre 2026)</div>
+      </div>
+
+      <!-- ═══ ORDRES DE GRANDEUR ═══ -->
+      <div class="rn-section">
+        <div class="rn-h2">💰 Les ordres de grandeur, rapportés aux finances publiques</div>
+        <div class="rn-sub">Pour situer les montants annoncés par rapport aux derniers chiffres officiels. Ce n'est pas un chiffrage du programme.</div>
+        <div style="overflow-x:auto">
+          <table style="width:100%;border-collapse:collapse;font-size:.85rem">
+            <thead>
+              <tr style="border-bottom:1px solid var(--border)">
+                <th style="text-align:left;padding:8px 12px;color:var(--muted);font-weight:700">Indicateur</th>
+                <th style="text-align:right;padding:8px 12px;color:var(--muted);font-weight:700">Dernier chiffre officiel</th>
+                <th style="text-align:right;padding:8px 12px;color:var(--muted);font-weight:700">Mesure Lisnard</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr style="border-bottom:1px solid var(--border)">
+                <td style="padding:8px 12px">Déficit public</td>
+                <td style="text-align:right;padding:8px 12px">152,5 Md€ · 5,1 % du PIB <span style="color:var(--muted)">(2025, INSEE)</span></td>
+                <td style="text-align:right;padding:8px 12px;color:#F59E0B;font-weight:700">−80 Md€ de dépenses = ~2,6 pts de PIB</td>
+              </tr>
+              <tr style="border-bottom:1px solid var(--border)">
+                <td style="padding:8px 12px">Dette publique</td>
+                <td style="text-align:right;padding:8px 12px">3 595,5 Md€ · 119,0 % du PIB <span style="color:var(--muted)">(T2 2026, INSEE)</span></td>
+                <td style="text-align:right;padding:8px 12px;color:var(--muted)">Pas d'objectif chiffré publié</td>
+              </tr>
+              <tr style="border-bottom:1px solid var(--border)">
+                <td style="padding:8px 12px">Cotisations sociales effectives</td>
+                <td style="text-align:right;padding:8px 12px">plus de 400 Md€ par an <span style="color:var(--muted)">(ordre de grandeur, comptes nationaux)</span></td>
+                <td style="text-align:right;padding:8px 12px;color:#4ade80;font-weight:700">−120 Md€ (plus d'un quart)</td>
+              </tr>
+              <tr>
+                <td style="padding:8px 12px">Emploi public</td>
+                <td style="text-align:right;padding:8px 12px">≈ 5,8 millions d'agents <span style="color:var(--muted)">(DGAFP)</span></td>
+                <td style="text-align:right;padding:8px 12px;color:#f6c343;font-weight:700">−450 000 (≈ −8 %)</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="rn-note"><strong>Lecture :</strong> les baisses de prélèvements annoncées (120 Md€ de cotisations, 40 Md€ d'impôts de production, 3 points de CSG) dépassent à elles seules les 80 Md€ d'économies de la première année. L'équilibre du programme repose donc sur la montée en charge des économies (jusqu'à 200 Md€ par an) et sur l'effet attendu de ces baisses sur la croissance — une hypothèse qu'aucun chiffrage indépendant n'a encore testée.</div>
+      </div>
+
+      <!-- ═══ SONDAGES ═══ -->
+      <div class="rn-section">
+        <div class="rn-h2">📈 La percée dans les sondages</div>
+        <div class="rn-sub">Intentions de vote au 1<sup>er</sup> tour depuis octobre 2026 (hypothèse principale de chaque sondage). Mise à jour automatique chaque lundi.</div>
+        <div class="rn-chart-wrap"><svg id="lnPolls" viewBox="0 0 860 300" role="img" aria-label="Évolution des intentions de vote pour David Lisnard, Édouard Philippe et Bruno Retailleau depuis octobre 2026"></svg></div>
+        <div class="rn-legend">
+          <div class="rn-legend-item"><div class="rn-legend-dot" style="background:#F59E0B"></div>Lisnard (Nouvelle Énergie)</div>
+          <div class="rn-legend-item"><div class="rn-legend-dot" style="background:#40A9FF"></div>Philippe (Horizons)</div>
+          <div class="rn-legend-item"><div class="rn-legend-dot" style="background:#9b6bff"></div>Retailleau (LR)</div>
+        </div>
+        <div class="rn-src">Source : <a href="/elections/sondages-2027/" style="color:var(--accent)">sondages présidentielle 2027</a> (Ifop, Ipsos, Harris, OpinionWay, Odoxa, Elabe, Cluster17, YouGov — via Wikipédia)</div>
+        <div class="rn-verdict" style="font-size:.88rem;line-height:1.7">
+          <strong style="color:#f6c343">Second tour :</strong> les duels testés fin novembre et début décembre 2026 face à Marine Le Pen vont de 45-55 (OpinionWay, 26 novembre) à 53-47 en faveur de Lisnard (Odoxa, 3 décembre), en passant par 47-53 (Ifop, 30 novembre) et 50-50 (Harris, 3 décembre).
+        </div>
+      </div>
+
+      <!-- ═══ LIMITES ═══ -->
+      <div class="rn-section">
+        <div class="rn-methodo" style="border-left-color:#F59E0B">
+          <div class="rn-methodo-title" style="color:#F59E0B">📚 Sources et limites</div>
+          <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;font-size:.84rem;line-height:1.7">
+            <div>
+              <strong style="color:var(--text)">Sources</strong>
+              <ul style="margin:6px 0 0;padding-left:18px">
+                <li>LCP — « Présidentielle 2027 : retraites, immigration, santé… Que propose David Lisnard ? », 14 décembre 2026</li>
+                <li>L'Hémicycle — fiche candidat David Lisnard, mise à jour du 14 décembre 2026</li>
+                <li>Wikipédia — David Lisnard (biographie, mandats, AMF)</li>
+                <li>Sondages : liste Wikipédia des sondages de la présidentielle 2027</li>
+                <li>INSEE — déficit 2025, dette au T2 2026 (29 septembre 2026)</li>
+              </ul>
+            </div>
+            <div>
+              <strong style="color:var(--text)">Limites</strong>
+              <ul style="margin:6px 0 0;padding-left:18px">
+                <li>Pas de programme officiel complet ni de chiffrage publié au 15 décembre 2026</li>
+                <li>Certaines mesures viennent du parti Nouvelle Énergie et pas forcément du candidat</li>
+                <li>Les montants et calendriers diffèrent parfois d'une source de presse à l'autre ; ils sont signalés</li>
+                <li>Aucune simulation macroéconomique indépendante n'est disponible</li>
+              </ul>
+            </div>
+          </div>
+          <div style="margin-top:20px;padding-top:16px;border-top:1px solid var(--border);display:flex;flex-wrap:wrap;gap:10px">
+            <a href="/programmes/le-pen-2027/" class="ln-pill">🔵 Programme Le Pen 2027 →</a>
+            <a href="/programmes/melenchon-2027/" class="ln-pill">🔴 Programme Mélenchon 2027 →</a>
+            <a href="/elections/bilans-candidats-2027/" class="ln-pill">🏛️ Bilans des candidats →</a>
+            <a href="/dette/" class="ln-pill">⏱️ Dette en direct →</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- ═══ FAQ ═══ -->
+      <div style="margin-top:40px">
+        <div class="rn-h2" style="margin-bottom:20px">❓ Questions fréquentes sur David Lisnard</div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false" onclick="toggleFaq(this)">Quel est le programme de David Lisnard pour 2027 ?<span class="faq-chevron">▼</span></button>
+          <div class="faq-a">Au 15 décembre 2026, il n'a pas publié de programme complet. Ses mesures annoncées : <strong>80 Md€ d'économies</strong> la première année pleine puis environ 200 Md€ par an, <strong>450 000 postes publics en moins</strong>, baisse de 120 Md€ des cotisations sociales et de 40 Md€ des impôts de production, un étage de retraite par capitalisation obligatoire, une immigration par quotas, la suppression des ARS et 20 000 places de prison.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false" onclick="toggleFaq(this)">Quel parti soutient David Lisnard ?<span class="faq-chevron">▼</span></button>
+          <div class="faq-a">Il est candidat de <strong>Nouvelle Énergie</strong>, le mouvement qu'il préside. Il a quitté Les Républicains le 25 mars 2026, faute de primaire ouverte à droite ; LR a désigné Bruno Retailleau le 19 avril 2026.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false" onclick="toggleFaq(this)">Combien fait David Lisnard dans les sondages ?<span class="faq-chevron">▼</span></button>
+          <div class="faq-a">Dans les six sondages publiés du 3 au 11 décembre 2026, il obtient <strong>13,5 à 17,5 %</strong> au premier tour, en 3<sup>e</sup> position derrière Marine Le Pen (29,5-34 %) et Jean-Luc Mélenchon (17-19,5 %). Il était à 6-7 % mi-octobre. Au second tour face à Le Pen, les sondages vont de 45-55 à 53-47.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false" onclick="toggleFaq(this)">David Lisnard a-t-il une expérience gouvernementale ?<span class="faq-chevron">▼</span></button>
+          <div class="faq-a">Non. Il n'a jamais été ministre ni parlementaire. Il est maire de Cannes depuis 2014 et président de l'Association des maires de France depuis 2021.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false" onclick="toggleFaq(this)">David Lisnard a-t-il des affaires judiciaires ?<span class="faq-chevron">▼</span></button>
+          <div class="faq-a">Aucune procédure pénale le visant n'est recensée au 15 décembre 2026. Voir notre page <a href="/elections/affaires-judiciaires-2027/" style="color:var(--accent)">affaires judiciaires des candidats 2027</a>.</div>
+        </div>
+      </div>
+
+    </div><!-- /max-width wrapper -->
+  </main>
+
+  <footer>
+    <span>le-francais-moyen.com — Sources : LCP · L'Hémicycle · Wikipédia · instituts de sondage · INSEE</span>
+    <span><a href="/questions/">Questions</a> · <a href="/elections/">Élections</a> · <a href="/sitemap.xml">Plan du site</a></span>
+  </footer>
+
+<script>
+function toggleFaq(btn){
+  const a=btn.nextElementSibling, open=a.classList.contains('open');
+  document.querySelectorAll('.faq-a').forEach(el=>el.classList.remove('open'));
+  document.querySelectorAll('.faq-q').forEach(el=>el.setAttribute('aria-expanded','false'));
+  if(!open){a.classList.add('open');btn.setAttribute('aria-expanded','true');}
+}
+
+/* ── Courbe sondages (données /data/sondages-2027.json, mises à jour chaque lundi) ── */
+(async function(){
+  const svg=document.getElementById('lnPolls');
+  if(!svg) return;
+  let data;
+  try{ data=await (await fetch('/data/sondages-2027.json')).json(); }catch(e){ return; }
+  const FROM='2026-10-01';
+  const polls=(data.polls||[]).filter(p=>p.date>=FROM && p.scores && p.scores.lisnard!=null).sort((a,b)=>a.date.localeCompare(b.date));
+  if(!polls.length) return;
+  const SERIES=[['lisnard','#F59E0B'],['philippe','#40A9FF'],['retailleau','#9b6bff']];
+  const W=860,H=300,L=40,R=20,T=16,B=34, t0=Date.parse(FROM), t1=Date.parse(polls[polls.length-1].date)+86400000*3;
+  const yMax=Math.max(20,Math.ceil(Math.max(...polls.flatMap(p=>SERIES.map(([k])=>p.scores[k]||0)))/5)*5);
+  const X=d=>L+(Date.parse(d)-t0)/(t1-t0)*(W-L-R), Y=v=>T+(1-v/yMax)*(H-T-B);
+  const NS='http://www.w3.org/2000/svg', el=(n,a)=>{const e=document.createElementNS(NS,n);for(const k in a)e.setAttribute(k,a[k]);svg.appendChild(e);return e;};
+  for(let v=0;v<=yMax;v+=5){ el('line',{x1:L,x2:W-R,y1:Y(v),y2:Y(v),stroke:'rgba(255,255,255,.08)'}); el('text',{x:L-6,y:Y(v)+4,'text-anchor':'end','font-size':11,fill:'#9aa0aa'}).textContent=v+' %'; }
+  ['2026-10-01','2026-11-01','2026-12-01','2027-01-01','2027-02-01','2027-03-01','2027-04-01'].filter(d=>Date.parse(d)<t1).forEach(d=>{
+    el('text',{x:X(d),y:H-10,'text-anchor':'middle','font-size':11,fill:'#9aa0aa'}).textContent=new Date(d).toLocaleDateString('fr-FR',{month:'short',year:'2-digit'});
+  });
+  SERIES.forEach(([k,c])=>{
+    const pts=polls.filter(p=>p.scores[k]!=null);
+    // moyenne glissante sur 5 sondages pour la ligne, points bruts en fond
+    const avg=pts.map((p,i)=>{const w=pts.slice(Math.max(0,i-4),i+1);return [p.date,w.reduce((s,q)=>s+q.scores[k],0)/w.length];});
+    pts.forEach(p=>{const c0=el('circle',{cx:X(p.date),cy:Y(p.scores[k]),r:3,fill:c,'fill-opacity':.35}); const t=document.createElementNS(NS,'title'); t.textContent=`${p.institute} (${p.date}) : ${String(p.scores[k]).replace('.',',')} %`; c0.appendChild(t);});
+    el('polyline',{points:avg.map(([d,v])=>X(d)+','+Y(v)).join(' '),fill:'none',stroke:c,'stroke-width':2.5,'stroke-linejoin':'round'});
+  });
+  // KPI : fourchette des sondages des 15 derniers jours
+  const last=polls[polls.length-1].date, cut=last.slice(0,7)+'-01';
+  const rec=polls.filter(p=>p.date>=cut).map(p=>p.scores.lisnard);
+  if(rec.length>=2){
+    const f=v=>String(v).replace('.',',');
+    document.getElementById('lnPollVal').textContent=`${f(Math.min(...rec))}-${f(Math.max(...rec))} %`;
+    document.getElementById('lnPollLbl').textContent=`Intentions de vote au 1er tour — ${rec.length} sondages de ${new Date(cut).toLocaleDateString('fr-FR',{month:'long',year:'numeric'})} (dernier : ${new Date(last).toLocaleDateString('fr-FR',{day:'numeric',month:'long'})})`;
+  }
+})();
+
+/* ── Nav mobile toggle ─────────────────────────────────── */
+(function(){
+  const btn=document.getElementById('navToggle');
+  const menu=document.getElementById('navMobile');
+  if(!btn||!menu) return;
+  btn.addEventListener('click',()=>{
+    const open=menu.classList.toggle('is-open');
+    btn.setAttribute('aria-expanded',open);
+    document.body.classList.toggle('nav-open',open);
+  });
+  menu.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{
+    menu.classList.remove('is-open');
+    btn.setAttribute('aria-expanded','false');
+    document.body.classList.remove('nav-open');
+  }));
+})();
+</script>
+</body>
+</html>

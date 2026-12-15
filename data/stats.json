@@ -3,40 +3,44 @@
     "site": "Le Français Moyen",
     "url": "https://le-francais-moyen.com",
     "description": "Chiffres clés de la dette publique et des finances publiques françaises — données officielles INSEE, Eurostat, Banque de France, AFT.",
-    "last_updated": "2026-06-25",
-    "next_update": "2026-09-30",
+    "last_updated": "2026-12-15",
+    "next_update": "2026-12-31",
     "update_frequency": "Trimestrielle (publication INSEE T+90 jours)",
     "license": "Données source sous licence Etalab Open Licence",
     "contact": "https://le-francais-moyen.com/a-propos/",
     "methodology": "https://le-francais-moyen.com/questions/comment-est-calculee-la-dette-publique.html"
   },
-
   "dette_publique": {
     "label": "Dette publique brute des administrations publiques (norme Maastricht)",
     "perimetre": "Ensemble des administrations publiques (APU) — État + collectivités + sécurité sociale + ODAC",
     "norme": "SEC 2010 / Règlement européen sur la procédure concernant les déficits excessifs",
-    "source": "INSEE — Comptes nationaux trimestriels, T1 2026",
-    "source_url": "https://www.insee.fr/fr/statistiques/serie/001563388",
-    "date_publication": "2026-06-25",
-    "periode_reference": "T1 2026 (31 mars 2026)",
-    "montant_milliards_eur": 3536.1,
-    "ratio_pib_pct": 117.5,
-    "par_habitant_eur": 51700,
-    "par_actif_eur": 100000,
-    "par_contribuable_eur": 144800,
+    "source": "INSEE — Informations rapides n° 239, dette trimestrielle de Maastricht, T2 2026",
+    "source_url": "https://www.insee.fr/fr/statistiques/9053525",
+    "date_publication": "2026-09-29",
+    "periode_reference": "T2 2026 (30 juin 2026)",
+    "montant_milliards_eur": 3595.5,
+    "ratio_pib_pct": 119.0,
+    "par_habitant_eur": 52000,
+    "par_actif_eur": 101700,
+    "par_contribuable_eur": 147200,
     "seuil_maastricht_pib_pct": 60,
-    "ecart_seuil_maastricht_pts": 57.5,
-    "evolution_annuelle_milliards": 161.5,
-    "evolution_t4_2025_t1_2026_milliards": 75.6,
+    "ecart_seuil_maastricht_pts": 59.0,
     "rythme_annualise_eur_par_seconde": 4832,
     "t4_2025": {
       "montant_milliards_eur": 3460.5,
       "ratio_pib_pct": 115.6,
       "date_publication": "2026-03-27"
     },
-    "note": "Stock T1 2026 : 3 536,1 Md€ au 31 mars 2026 (source INSEE, publié le 25 juin 2026). Rythme du compteur pédagogique : déficit annualisé 2025 de 152,5 Md€ ÷ 31 536 000 s = 4 832 €/s. La variation trimestrielle de dette ne se déduit pas directement du déficit : des ajustements stock-flux, trésorerie et actifs financiers expliquent l'écart (note méthodologique INSEE)."
+    "note": "Stock T2 2026 : 3 595,5 Md€ au 30 juin 2026 (INSEE, publié le 29 septembre 2026), soit +59,6 Md€ sur le trimestre. Par habitant : 3 595,5 Md€ ÷ 69,1 M habitants (INSEE, 1er janvier 2026). Rythme du compteur pédagogique : déficit 2025 de 152,5 Md€ ÷ 31 536 000 s = 4 832 €/s. La variation trimestrielle de dette ne se déduit pas directement du déficit (ajustements stock-flux, trésorerie).",
+    "evolution_t1_2026_t2_2026_milliards": 59.6,
+    "dette_nette_milliards_eur": 3366.8,
+    "dette_nette_ratio_pib_pct": 111.4,
+    "t1_2026": {
+      "montant_milliards_eur": 3536.1,
+      "ratio_pib_pct": 117.5,
+      "date_publication": "2026-06-25"
+    }
   },
-
   "deficit_public": {
     "label": "Déficit public des administrations publiques",
     "perimetre": "Ensemble des administrations publiques (APU)",
@@ -52,7 +56,6 @@
     "comparaison_2024_pib_pct": 6.1,
     "evolution": "Amélioration de 1 point de PIB entre 2024 et 2025 (6,1 % → 5,1 %)"
   },
-
   "interets_dette": {
     "label": "Charge d'intérêts — deux périmètres officiels",
     "note_perimetre": "ATTENTION : deux chiffres coexistent selon le périmètre retenu. Ils ne sont pas comparables directement.",
@@ -72,7 +75,6 @@
       "note": "Ce chiffre couvre uniquement la dette de l'État au sens du budget général, hors sécurité sociale, collectivités et ODAC. Il dépasse la Défense (~49 Md€) mais reste inférieur au budget total de l'Éducation nationale selon le périmètre budgétaire retenu."
     }
   },
-
   "composition_apu": {
     "label": "Répartition de la dette publique par sous-secteur (estimation 2025)",
     "source": "INSEE — Comptes nationaux, Banque de France",
@@ -81,7 +83,6 @@
     "apul_collectivites_pct": 9,
     "odac_pct": 3
   },
-
   "detenteurs_dette": {
     "label": "Qui détient la dette française négociable (OAT + BTF)",
     "source": "Banque de France — Statistiques T3 2025",
@@ -91,44 +92,126 @@
     "bce_eurosysteme_pct": 20,
     "note": "Ces pourcentages concernent la dette négociable de l'État (OAT + BTF), soit environ 70 % de la dette APU totale."
   },
-
   "historique_ratio_dette_pib": {
     "label": "Ratio dette/PIB historique — points de repère",
     "source": "INSEE / Eurostat",
     "data": [
-      {"annee": 1980, "ratio_pib_pct": 21.0},
-      {"annee": 1990, "ratio_pib_pct": 35.2},
-      {"annee": 2000, "ratio_pib_pct": 59.5},
-      {"annee": 2007, "ratio_pib_pct": 64.5},
-      {"annee": 2010, "ratio_pib_pct": 85.3},
-      {"annee": 2019, "ratio_pib_pct": 97.4},
-      {"annee": 2020, "ratio_pib_pct": 114.6},
-      {"annee": 2021, "ratio_pib_pct": 112.9},
-      {"annee": 2022, "ratio_pib_pct": 111.6},
-      {"annee": 2023, "ratio_pib_pct": 112.0},
-      {"annee": 2024, "ratio_pib_pct": 113.7},
-      {"annee": 2025, "ratio_pib_pct": 115.6},
-      {"annee": 2026, "trimestre": "T1", "ratio_pib_pct": 117.5}
+      {
+        "annee": 1980,
+        "ratio_pib_pct": 21.0
+      },
+      {
+        "annee": 1990,
+        "ratio_pib_pct": 35.2
+      },
+      {
+        "annee": 2000,
+        "ratio_pib_pct": 59.5
+      },
+      {
+        "annee": 2007,
+        "ratio_pib_pct": 64.5
+      },
+      {
+        "annee": 2010,
+        "ratio_pib_pct": 85.3
+      },
+      {
+        "annee": 2019,
+        "ratio_pib_pct": 97.4
+      },
+      {
+        "annee": 2020,
+        "ratio_pib_pct": 114.6
+      },
+      {
+        "annee": 2021,
+        "ratio_pib_pct": 112.9
+      },
+      {
+        "annee": 2022,
+        "ratio_pib_pct": 111.6
+      },
+      {
+        "annee": 2023,
+        "ratio_pib_pct": 112.0
+      },
+      {
+        "annee": 2024,
+        "ratio_pib_pct": 113.7
+      },
+      {
+        "annee": 2025,
+        "ratio_pib_pct": 115.6
+      },
+      {
+        "annee": 2026,
+        "trimestre": "T1",
+        "ratio_pib_pct": 117.5
+      },
+      {
+        "annee": 2026,
+        "trimestre": "T2",
+        "ratio_pib_pct": 119.0
+      }
     ]
   },
-
   "comparaison_europeenne_2025": {
     "label": "Ratio dette/PIB des principaux pays européens (2025, Eurostat)",
     "source": "Eurostat — Government consolidated gross debt",
     "data": [
-      {"pays": "Grèce", "code": "GR", "ratio_pib_pct": 168.4},
-      {"pays": "Italie", "code": "IT", "ratio_pib_pct": 137.3},
-      {"pays": "France", "code": "FR", "ratio_pib_pct": 115.6},
-      {"pays": "Espagne", "code": "ES", "ratio_pib_pct": 104.6},
-      {"pays": "Belgique", "code": "BE", "ratio_pib_pct": 105.2},
-      {"pays": "Portugal", "code": "PT", "ratio_pib_pct": 98.7},
-      {"pays": "Zone euro (moyenne)", "code": "EA", "ratio_pib_pct": 88.9},
-      {"pays": "Pays-Bas", "code": "NL", "ratio_pib_pct": 46.1},
-      {"pays": "Allemagne", "code": "DE", "ratio_pib_pct": 62.9},
-      {"pays": "Suède", "code": "SE", "ratio_pib_pct": 32.1}
+      {
+        "pays": "Grèce",
+        "code": "GR",
+        "ratio_pib_pct": 168.4
+      },
+      {
+        "pays": "Italie",
+        "code": "IT",
+        "ratio_pib_pct": 137.3
+      },
+      {
+        "pays": "France",
+        "code": "FR",
+        "ratio_pib_pct": 115.6
+      },
+      {
+        "pays": "Espagne",
+        "code": "ES",
+        "ratio_pib_pct": 104.6
+      },
+      {
+        "pays": "Belgique",
+        "code": "BE",
+        "ratio_pib_pct": 105.2
+      },
+      {
+        "pays": "Portugal",
+        "code": "PT",
+        "ratio_pib_pct": 98.7
+      },
+      {
+        "pays": "Zone euro (moyenne)",
+        "code": "EA",
+        "ratio_pib_pct": 88.9
+      },
+      {
+        "pays": "Pays-Bas",
+        "code": "NL",
+        "ratio_pib_pct": 46.1
+      },
+      {
+        "pays": "Allemagne",
+        "code": "DE",
+        "ratio_pib_pct": 62.9
+      },
+      {
+        "pays": "Suède",
+        "code": "SE",
+        "ratio_pib_pct": 32.1
+      }
     ]
   },
-
   "sources_officielles": {
     "insee": {
       "nom": "Institut national de la statistique et des études économiques",
@@ -150,5 +233,26 @@
       "url": "https://www.banque-france.fr/statistiques",
       "publication": "Statistiques sur la dette et les finances publiques"
     }
+  },
+  "conjoncture": {
+    "label": "Derniers indicateurs conjoncturels (INSEE)",
+    "date_maj": "2026-12-15",
+    "pib_t3_2026_variation_pct": -0.2,
+    "pib_t3_2026_source": "INSEE, comptes trimestriels, résultats détaillés du 27 novembre 2026 (1re estimation : -0,1 %)",
+    "acquis_croissance_2026_pct": 0.1,
+    "chomage_bit_t3_2026_pct": 8.2,
+    "chomage_source": "INSEE, Informations rapides du 10 novembre 2026",
+    "chomage_prochaine_publication": "2027-02-16",
+    "inflation_ipc_novembre_2026_pct": 2.9,
+    "inflation_source": "INSEE, estimation provisoire du 27 novembre 2026 (IPCH : 3,2 %)",
+    "smic_horaire_brut_eur": 12.51,
+    "smic_depuis": "2026-12-01",
+    "smic_source": "Décret n° 2026-1082 du 25 novembre 2026"
+  },
+  "budget_2027": {
+    "statut": "PLF 2027 adopté par le Sénat le 9 décembre 2026 ; échec de la CMP ; adoption définitive visée pour le 18 décembre 2026 (recours au 49.3 annoncé)",
+    "objectif_deficit_2027_pct_pib": 5.0,
+    "deficit_2026_attendu_pct_pib": 5.4,
+    "prevision_croissance_2027_pct": 0.5
   }
 }

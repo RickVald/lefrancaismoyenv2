@@ -1,126 +1,1809 @@
 {
-  "updated": "2026-08-25",
+  "updated": "2026-12-15",
   "source": "Wikipedia — Liste de sondages sur l'élection présidentielle française de 2027",
   "source_url": "https://fr.wikipedia.org/wiki/Liste_de_sondages_sur_l%27%C3%A9lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2027",
   "candidates": {
-    "le_pen":    { "name": "Marine Le Pen",      "party": "RN",       "color": "#003189" },
-    "bardella":  { "name": "Jordan Bardella",    "party": "RN",       "color": "#1a4ac4" },
-    "philippe":  { "name": "Édouard Philippe",   "party": "Horizons", "color": "#40A9FF" },
-    "attal":     { "name": "Gabriel Attal",      "party": "RE",       "color": "#66C0FF" },
-    "melenchon": { "name": "J.-L. Mélenchon",   "party": "LFI",      "color": "#CC1100" },
-    "glucksmann":{ "name": "R. Glucksmann",      "party": "PS/PP",    "color": "#E75480" },
-    "retailleau":{ "name": "É. Retailleau",      "party": "LR",       "color": "#6B48FF" },
-    "zemmour":   { "name": "Éric Zemmour",       "party": "REC",      "color": "#888888" },
-    "tondelier": { "name": "M. Tondelier",       "party": "Verts",    "color": "#3BA35A" }
+    "le_pen": {
+      "name": "Marine Le Pen",
+      "party": "RN",
+      "color": "#003189"
+    },
+    "bardella": {
+      "name": "Jordan Bardella",
+      "party": "RN",
+      "color": "#1a4ac4"
+    },
+    "philippe": {
+      "name": "Édouard Philippe",
+      "party": "Horizons",
+      "color": "#40A9FF"
+    },
+    "attal": {
+      "name": "Gabriel Attal",
+      "party": "RE",
+      "color": "#66C0FF"
+    },
+    "melenchon": {
+      "name": "J.-L. Mélenchon",
+      "party": "LFI",
+      "color": "#CC1100"
+    },
+    "glucksmann": {
+      "name": "R. Glucksmann",
+      "party": "PS/PP",
+      "color": "#E75480"
+    },
+    "retailleau": {
+      "name": "É. Retailleau",
+      "party": "LR",
+      "color": "#6B48FF"
+    },
+    "zemmour": {
+      "name": "Éric Zemmour",
+      "party": "REC",
+      "color": "#888888"
+    },
+    "tondelier": {
+      "name": "M. Tondelier",
+      "party": "Verts",
+      "color": "#3BA35A",
+      "note": "Retirée le 13/12/2026 (soutien à Mélenchon)"
+    },
+    "lisnard": {
+      "name": "David Lisnard",
+      "party": "Nouvelle Énergie",
+      "color": "#F59E0B"
+    },
+    "villepin": {
+      "name": "D. de Villepin",
+      "party": "LFH",
+      "color": "#14B8A6"
+    },
+    "roussel": {
+      "name": "Fabien Roussel",
+      "party": "PCF",
+      "color": "#B91C1C"
+    }
   },
   "polls": [
     {
+      "date": "2026-12-11",
+      "institute": "Elabe",
+      "client": "BFM TV et La Tribune Dimanche",
+      "n": 1420,
+      "scores": {
+        "arthaud": 1,
+        "melenchon": 17,
+        "roussel": 1.5,
+        "tondelier": 1.5,
+        "glucksmann": 11.5,
+        "attal": 3,
+        "philippe": 6.5,
+        "villepin": 2,
+        "retailleau": 2.5,
+        "lisnard": 14.5,
+        "dupont_aignan": 3,
+        "le_pen": 30,
+        "zemmour": 3
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "institute": "OpinionWay",
+      "client": "Les Échos et Radio Classique",
+      "n": 945,
+      "scores": {
+        "arthaud": 1,
+        "melenchon": 18,
+        "roussel": 1,
+        "tondelier": 1,
+        "glucksmann": 12,
+        "attal": 2,
+        "philippe": 7,
+        "villepin": 1,
+        "retailleau": 3,
+        "lisnard": 16,
+        "dupont_aignan": 1,
+        "le_pen": 34,
+        "zemmour": 3
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "institute": "Ifop",
+      "client": "LCI et Sud Radio",
+      "n": 1884,
+      "scores": {
+        "arthaud": 0,
+        "melenchon": 18,
+        "roussel": 2,
+        "tondelier": 1.5,
+        "glucksmann": 10,
+        "attal": 3,
+        "philippe": 7,
+        "villepin": 1.5,
+        "retailleau": 2,
+        "lisnard": 17,
+        "dupont_aignan": 1.5,
+        "le_pen": 31,
+        "zemmour": 3
+      }
+    },
+    {
+      "date": "2026-12-03",
+      "institute": "Odoxa",
+      "client": "la presse régionale, Public Sénat et Le Nouvel Obs",
+      "n": 1032,
+      "scores": {
+        "arthaud": 0.5,
+        "melenchon": 19.5,
+        "roussel": 1,
+        "tondelier": 2,
+        "glucksmann": 11.5,
+        "philippe": 9,
+        "lisnard": 17.5,
+        "dupont_aignan": 2,
+        "le_pen": 30.5,
+        "zemmour": 3.5
+      }
+    },
+    {
+      "date": "2026-12-03",
+      "institute": "Harris",
+      "client": "M6, RTL et L'Express",
+      "n": 2103,
+      "scores": {
+        "arthaud": 1,
+        "melenchon": 17,
+        "roussel": 1,
+        "tondelier": 1,
+        "glucksmann": 9,
+        "attal": 5,
+        "philippe": 6,
+        "villepin": 2,
+        "retailleau": 4,
+        "lisnard": 16,
+        "dupont_aignan": 1,
+        "le_pen": 31,
+        "zemmour": 5
+      }
+    },
+    {
+      "date": "2026-12-03",
+      "institute": "Ipsos",
+      "client": "Le Monde, le CEVIPOF, la Fondation Jean-Jaurès et l'Institut Montaigne",
+      "n": 12490,
+      "scores": {
+        "arthaud": 0.5,
+        "melenchon": 17.5,
+        "roussel": 2,
+        "tondelier": 2.5,
+        "glucksmann": 11,
+        "attal": 3,
+        "philippe": 7.5,
+        "villepin": 2.5,
+        "retailleau": 3,
+        "lisnard": 13.5,
+        "dupont_aignan": 2,
+        "le_pen": 29.5,
+        "zemmour": 3
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "institute": "Ifop",
+      "client": "LCI, Le Figaro et Sud Radio",
+      "n": 1694,
+      "scores": {
+        "arthaud": 0.5,
+        "melenchon": 17,
+        "roussel": 1.5,
+        "tondelier": 2,
+        "glucksmann": 8,
+        "attal": 3,
+        "philippe": 8,
+        "villepin": 2,
+        "retailleau": 3,
+        "lisnard": 15,
+        "dupont_aignan": 1.5,
+        "le_pen": 34,
+        "zemmour": 2
+      }
+    },
+    {
+      "date": "2026-11-26",
+      "institute": "OpinionWay",
+      "client": "RCF et La Vie",
+      "n": 912,
+      "scores": {
+        "arthaud": 1,
+        "melenchon": 16,
+        "roussel": 2,
+        "tondelier": 2,
+        "glucksmann": 10,
+        "attal": 5,
+        "philippe": 7,
+        "villepin": 3,
+        "retailleau": 4,
+        "lisnard": 11,
+        "dupont_aignan": 1,
+        "le_pen": 33,
+        "zemmour": 3
+      }
+    },
+    {
+      "date": "2026-11-26",
+      "institute": "OpinionWay",
+      "client": "CNews",
+      "n": 912,
+      "scores": {
+        "arthaud": 1,
+        "melenchon": 16,
+        "roussel": 2,
+        "tondelier": 1,
+        "glucksmann": 10,
+        "attal": 4,
+        "philippe": 8,
+        "villepin": 2,
+        "retailleau": 4,
+        "lisnard": 12,
+        "dupont_aignan": 2,
+        "le_pen": 33,
+        "zemmour": 3
+      }
+    },
+    {
+      "date": "2026-11-26",
+      "institute": "Cluster 17",
+      "client": "Politico",
+      "n": 1534,
+      "scores": {
+        "arthaud": 0.5,
+        "melenchon": 22,
+        "roussel": 2.5,
+        "tondelier": 2.5,
+        "glucksmann": 13,
+        "philippe": 15.5,
+        "dupont_aignan": 3.5,
+        "le_pen": 35,
+        "zemmour": 5.5
+      }
+    },
+    {
+      "date": "2026-11-19",
+      "institute": "Harris",
+      "client": "M6, RTL et L'Express",
+      "n": 2088,
+      "scores": {
+        "arthaud": 1,
+        "melenchon": 18,
+        "roussel": 1,
+        "tondelier": 1,
+        "glucksmann": 11,
+        "attal": 4,
+        "philippe": 9,
+        "villepin": 1,
+        "retailleau": 4,
+        "lisnard": 11,
+        "dupont_aignan": 1,
+        "le_pen": 31,
+        "zemmour": 3
+      }
+    },
+    {
+      "date": "2026-11-17",
+      "institute": "YouGov",
+      "client": "Le HuffPost",
+      "n": 952,
+      "scores": {
+        "arthaud": 1,
+        "melenchon": 19,
+        "roussel": 2,
+        "tondelier": 4,
+        "glucksmann": 9,
+        "attal": 5,
+        "philippe": 8,
+        "retailleau": 6,
+        "lisnard": 9,
+        "dupont_aignan": 2,
+        "le_pen": 32,
+        "zemmour": 3
+      }
+    },
+    {
+      "date": "2026-11-16",
+      "institute": "Ifop",
+      "client": "TF1-LCI, Le Figaro et Sud Radio",
+      "n": 1690,
+      "scores": {
+        "arthaud": 0,
+        "melenchon": 17,
+        "roussel": 1.5,
+        "tondelier": 2,
+        "glucksmann": 8,
+        "attal": 4.5,
+        "philippe": 10,
+        "villepin": 1.5,
+        "retailleau": 4,
+        "lisnard": 8,
+        "dupont_aignan": 1.5,
+        "le_pen": 32,
+        "zemmour": 3
+      }
+    },
+    {
+      "date": "2026-11-13",
+      "institute": "Elabe",
+      "client": "BFM TV et La Tribune Dimanche",
+      "n": 1500,
+      "scores": {
+        "arthaud": 0.5,
+        "melenchon": 17,
+        "roussel": 2,
+        "tondelier": 3,
+        "glucksmann": 13.5,
+        "philippe": 15,
+        "villepin": 2.5,
+        "retailleau": 6,
+        "dupont_aignan": 3,
+        "le_pen": 33,
+        "zemmour": 4.5
+      }
+    },
+    {
+      "date": "2026-11-12",
+      "institute": "OpinionWay",
+      "client": "CNews",
+      "n": 964,
+      "scores": {
+        "arthaud": 1,
+        "melenchon": 16,
+        "roussel": 2,
+        "tondelier": 3,
+        "glucksmann": 10,
+        "attal": 3,
+        "philippe": 12,
+        "retailleau": 4,
+        "lisnard": 9,
+        "dupont_aignan": 2,
+        "le_pen": 31,
+        "zemmour": 3
+      }
+    },
+    {
+      "date": "2026-11-10",
+      "institute": "OpinionWay",
+      "client": "Les Échos et Radio Classique",
+      "n": 982,
+      "scores": {
+        "arthaud": 1,
+        "melenchon": 17,
+        "roussel": 1,
+        "tondelier": 3,
+        "glucksmann": 11,
+        "attal": 4,
+        "philippe": 11,
+        "retailleau": 4,
+        "lisnard": 10,
+        "dupont_aignan": 1,
+        "le_pen": 34,
+        "zemmour": 3
+      }
+    },
+    {
+      "date": "2026-11-10",
+      "institute": "Cluster17",
+      "client": "Politico",
+      "n": 1164,
+      "scores": {
+        "arthaud": 0.5,
+        "melenchon": 20,
+        "roussel": 2,
+        "tondelier": 1.5,
+        "glucksmann": 11,
+        "philippe": 13.5,
+        "retailleau": 5,
+        "lisnard": 10,
+        "dupont_aignan": 3,
+        "le_pen": 30.5,
+        "zemmour": 3
+      }
+    },
+    {
+      "date": "2026-11-05",
+      "institute": "Harris",
+      "client": "M6 et RTL",
+      "n": 2101,
+      "scores": {
+        "arthaud": 1,
+        "melenchon": 19,
+        "roussel": 1,
+        "tondelier": 2,
+        "glucksmann": 11,
+        "philippe": 12,
+        "villepin": 2,
+        "retailleau": 5,
+        "lisnard": 9,
+        "dupont_aignan": 1,
+        "le_pen": 34,
+        "zemmour": 3
+      }
+    },
+    {
+      "date": "2026-11-05",
+      "institute": "Ifop",
+      "client": "Sud Radio",
+      "n": 1834,
+      "scores": {
+        "arthaud": 0.5,
+        "melenchon": 18,
+        "roussel": 3,
+        "tondelier": 3,
+        "glucksmann": 13,
+        "philippe": 19,
+        "dupont_aignan": 1.5,
+        "le_pen": 37,
+        "zemmour": 5
+      }
+    },
+    {
+      "date": "2026-10-29",
+      "institute": "Ifop",
+      "client": "LCI",
+      "n": 1501,
+      "scores": {
+        "arthaud": 0.5,
+        "melenchon": 18,
+        "roussel": 2,
+        "tondelier": 3,
+        "glucksmann": 10,
+        "attal": 5,
+        "philippe": 9.5,
+        "retailleau": 4,
+        "lisnard": 7,
+        "dupont_aignan": 1.5,
+        "le_pen": 35,
+        "zemmour": 4.5
+      }
+    },
+    {
+      "date": "2026-10-22",
+      "institute": "Ipsos",
+      "client": "Le Parisien",
+      "n": 1500,
+      "scores": {
+        "arthaud": 0.5,
+        "melenchon": 17,
+        "roussel": 2,
+        "tondelier": 3.5,
+        "glucksmann": 13,
+        "attal": 4,
+        "philippe": 13,
+        "retailleau": 7.5,
+        "dupont_aignan": 1.5,
+        "le_pen": 33.5,
+        "zemmour": 4.5
+      }
+    },
+    {
+      "date": "2026-10-22",
+      "institute": "OpinionWay",
+      "client": "CNews",
+      "n": 973,
+      "scores": {
+        "melenchon": 16,
+        "roussel": 1,
+        "tondelier": 1,
+        "glucksmann": 13,
+        "attal": 4,
+        "philippe": 12,
+        "retailleau": 6,
+        "lisnard": 6,
+        "dupont_aignan": 1,
+        "le_pen": 36,
+        "zemmour": 4
+      }
+    },
+    {
+      "date": "2026-10-22",
+      "institute": "Cluster17",
+      "client": "Politico",
+      "n": 2817,
+      "scores": {
+        "arthaud": 0.5,
+        "melenchon": 18.5,
+        "roussel": 2,
+        "tondelier": 2,
+        "glucksmann": 13,
+        "philippe": 16,
+        "retailleau": 8,
+        "dupont_aignan": 3,
+        "le_pen": 33,
+        "zemmour": 4
+      }
+    },
+    {
+      "date": "2026-10-21",
+      "institute": "Harris",
+      "client": "M6 et RTL",
+      "n": 2094,
+      "scores": {
+        "arthaud": 1,
+        "melenchon": 17,
+        "roussel": 2,
+        "tondelier": 2,
+        "glucksmann": 12,
+        "philippe": 15,
+        "villepin": 1,
+        "retailleau": 4,
+        "lisnard": 7,
+        "dupont_aignan": 1,
+        "le_pen": 33,
+        "zemmour": 5
+      }
+    },
+    {
+      "date": "2026-10-19",
+      "institute": "Ifop",
+      "client": "LCI, Le Figaro et Sud Radio",
+      "n": 1928,
+      "scores": {
+        "arthaud": 0.5,
+        "melenchon": 16.5,
+        "roussel": 3,
+        "tondelier": 3,
+        "glucksmann": 13.5,
+        "attal": 5,
+        "philippe": 12,
+        "retailleau": 5,
+        "dupont_aignan": 2,
+        "le_pen": 36,
+        "zemmour": 3.5
+      }
+    },
+    {
+      "date": "2026-10-16",
+      "institute": "Elabe",
+      "client": "BFM TV et La Tribune Dimanche",
+      "n": 1701,
+      "scores": {
+        "arthaud": 1,
+        "melenchon": 15,
+        "roussel": 1.5,
+        "tondelier": 3,
+        "glucksmann": 15.5,
+        "philippe": 16.5,
+        "villepin": 2,
+        "retailleau": 7,
+        "dupont_aignan": 2.5,
+        "le_pen": 32.5,
+        "zemmour": 3.5
+      }
+    },
+    {
+      "date": "2026-10-15",
+      "institute": "Cluster17",
+      "client": "Le Point",
+      "n": 1263,
+      "scores": {
+        "arthaud": 0.5,
+        "melenchon": 18,
+        "roussel": 1.5,
+        "tondelier": 2,
+        "glucksmann": 11,
+        "philippe": 17,
+        "retailleau": 7,
+        "lisnard": 7,
+        "dupont_aignan": 2,
+        "le_pen": 31,
+        "zemmour": 3
+      }
+    },
+    {
+      "date": "2026-10-15",
+      "institute": "YouGov",
+      "client": "Le HuffPost",
+      "n": 1094,
+      "scores": {
+        "arthaud": 0,
+        "melenchon": 15,
+        "roussel": 3,
+        "tondelier": 6,
+        "glucksmann": 12,
+        "attal": 6,
+        "philippe": 10,
+        "retailleau": 6,
+        "dupont_aignan": 3,
+        "le_pen": 36,
+        "zemmour": 3
+      }
+    },
+    {
+      "date": "2026-10-14",
+      "institute": "OpinionWay",
+      "client": "CNews",
+      "n": 1043,
+      "scores": {
+        "arthaud": 1,
+        "melenchon": 15,
+        "roussel": 1,
+        "tondelier": 2,
+        "glucksmann": 13,
+        "attal": 5,
+        "philippe": 12,
+        "retailleau": 6,
+        "lisnard": 4,
+        "dupont_aignan": 1,
+        "le_pen": 35,
+        "zemmour": 5
+      }
+    },
+    {
+      "date": "2026-10-14",
+      "institute": "OpinionWay",
+      "client": "Les Échos et Radio Classique",
+      "n": 1001,
+      "scores": {
+        "melenchon": 14,
+        "roussel": 3,
+        "tondelier": 3,
+        "glucksmann": 13,
+        "attal": 7,
+        "philippe": 12,
+        "retailleau": 7,
+        "dupont_aignan": 2,
+        "le_pen": 35,
+        "zemmour": 4
+      }
+    },
+    {
+      "date": "2026-10-14",
+      "institute": "Ifop",
+      "client": "LCI et Sud Radio",
+      "n": 1390,
+      "scores": {
+        "arthaud": 0,
+        "melenchon": 16,
+        "roussel": 2,
+        "tondelier": 2,
+        "glucksmann": 11.5,
+        "attal": 5,
+        "philippe": 13,
+        "villepin": 1.5,
+        "retailleau": 5,
+        "lisnard": 6,
+        "dupont_aignan": 1,
+        "le_pen": 32,
+        "zemmour": 3
+      }
+    },
+    {
+      "date": "2026-10-08",
+      "institute": "Harris",
+      "client": "M6 et RTL",
+      "n": 2004,
+      "scores": {
+        "arthaud": 1,
+        "melenchon": 19,
+        "roussel": 2,
+        "tondelier": 5,
+        "glucksmann": 7,
+        "attal": 12,
+        "retailleau": 10,
+        "dupont_aignan": 2,
+        "le_pen": 37,
+        "zemmour": 5
+      }
+    },
+    {
+      "date": "2026-10-07",
+      "institute": "Odoxa",
+      "client": "la presse régionale, Public Sénat et Le Nouvel Obs",
+      "n": 12005,
+      "scores": {
+        "arthaud": 0.5,
+        "melenchon": 18,
+        "roussel": 2,
+        "tondelier": 3,
+        "glucksmann": 9.5,
+        "philippe": 17,
+        "retailleau": 6.5,
+        "dupont_aignan": 2,
+        "le_pen": 37,
+        "zemmour": 4.5
+      }
+    },
+    {
+      "date": "2026-09-29",
+      "institute": "Ifop",
+      "client": "LCI, Le Figaro et Sud Radio",
+      "n": 1527,
+      "scores": {
+        "arthaud": 0.5,
+        "melenchon": 15,
+        "roussel": 2.5,
+        "tondelier": 3,
+        "glucksmann": 11,
+        "attal": 8,
+        "philippe": 16,
+        "retailleau": 7,
+        "dupont_aignan": 1,
+        "le_pen": 32,
+        "zemmour": 4
+      }
+    },
+    {
+      "date": "2026-09-24",
+      "institute": "Harris",
+      "client": "M6 et RTL",
+      "n": 1974,
+      "scores": {
+        "arthaud": 1,
+        "melenchon": 17,
+        "roussel": 3,
+        "tondelier": 5,
+        "glucksmann": 8,
+        "attal": 13,
+        "retailleau": 10,
+        "dupont_aignan": 2,
+        "le_pen": 36,
+        "zemmour": 5
+      }
+    },
+    {
+      "date": "2026-09-21",
+      "institute": "YouGov",
+      "client": "Le HuffPost",
+      "n": 1103,
+      "scores": {
+        "arthaud": 1,
+        "melenchon": 17,
+        "roussel": 2,
+        "tondelier": 3,
+        "glucksmann": 8,
+        "attal": 9,
+        "philippe": 12,
+        "retailleau": 8,
+        "dupont_aignan": 2,
+        "le_pen": 34,
+        "zemmour": 6
+      }
+    },
+    {
+      "date": "2026-09-16",
+      "institute": "Cluster17",
+      "client": "Politico",
+      "n": 1943,
+      "scores": {
+        "arthaud": 0.5,
+        "melenchon": 19,
+        "roussel": 2,
+        "tondelier": 2.5,
+        "glucksmann": 12,
+        "philippe": 19,
+        "retailleau": 7.5,
+        "dupont_aignan": 3,
+        "le_pen": 31,
+        "zemmour": 3.5
+      }
+    },
+    {
+      "date": "2026-09-11",
+      "institute": "Ifop",
+      "client": "le Parti du vote blanc",
+      "n": 1548,
+      "scores": {
+        "arthaud": 0.5,
+        "melenchon": 17,
+        "roussel": 2,
+        "tondelier": 3,
+        "glucksmann": 9,
+        "attal": 7,
+        "philippe": 14,
+        "retailleau": 6.5,
+        "dupont_aignan": 2,
+        "le_pen": 35,
+        "zemmour": 4
+      }
+    },
+    {
+      "date": "2026-09-10",
+      "institute": "OpinionWay",
+      "client": "CNews",
+      "n": 1001,
+      "scores": {
+        "arthaud": 1,
+        "melenchon": 16,
+        "roussel": 3,
+        "tondelier": 3,
+        "glucksmann": 7,
+        "attal": 8,
+        "philippe": 16,
+        "retailleau": 7,
+        "dupont_aignan": 2,
+        "le_pen": 32,
+        "zemmour": 2
+      }
+    },
+    {
+      "date": "2026-09-10",
+      "institute": "Harris",
+      "client": "M6 et RTL",
+      "n": 2052,
+      "scores": {
+        "arthaud": 1,
+        "melenchon": 17,
+        "roussel": 3,
+        "tondelier": 4,
+        "glucksmann": 7,
+        "attal": 15,
+        "retailleau": 10,
+        "dupont_aignan": 2,
+        "le_pen": 36,
+        "zemmour": 5
+      }
+    },
+    {
+      "date": "2026-09-09",
+      "institute": "OpinionWay",
+      "client": "Les Échos et Radio Classique",
+      "n": 1001,
+      "scores": {
+        "melenchon": 15,
+        "roussel": 2,
+        "tondelier": 3,
+        "glucksmann": 9,
+        "attal": 8,
+        "philippe": 15,
+        "retailleau": 8,
+        "dupont_aignan": 2,
+        "le_pen": 34,
+        "zemmour": 4
+      }
+    },
+    {
+      "date": "2026-09-09",
+      "institute": "Ipsos",
+      "client": "le CEVIPOF, Le Monde, la Fondation Jean-Jaurès et l'Institut Montaigne",
+      "n": 13060,
+      "scores": {
+        "arthaud": 0.5,
+        "melenchon": 15.5,
+        "roussel": 2.5,
+        "tondelier": 4,
+        "glucksmann": 11.5,
+        "attal": 6,
+        "philippe": 14,
+        "retailleau": 7,
+        "dupont_aignan": 2,
+        "le_pen": 33,
+        "zemmour": 4
+      }
+    },
+    {
+      "date": "2026-09-04",
+      "institute": "OpinionWay",
+      "client": "Sébastien Bonnal",
+      "n": 1034,
+      "scores": {
+        "arthaud": 1,
+        "melenchon": 16,
+        "roussel": 2,
+        "tondelier": 3,
+        "glucksmann": 12,
+        "attal": 7,
+        "philippe": 15,
+        "retailleau": 7,
+        "le_pen": 34,
+        "zemmour": 3
+      }
+    },
+    {
+      "date": "2026-09-03",
+      "institute": "OpinionWay",
+      "client": "Le Journal du dimanche",
+      "n": 1003,
+      "scores": {
+        "arthaud": 1,
+        "melenchon": 17,
+        "roussel": 3,
+        "tondelier": 4,
+        "glucksmann": 13,
+        "attal": 13,
+        "retailleau": 11,
+        "le_pen": 35,
+        "zemmour": 3
+      }
+    },
+    {
+      "date": "2026-09-02",
+      "institute": "Ipsos",
+      "client": "Le Parisien",
+      "n": 1500,
+      "scores": {
+        "arthaud": 0.5,
+        "melenchon": 15,
+        "roussel": 2.5,
+        "tondelier": 3.5,
+        "glucksmann": 11.5,
+        "attal": 7.5,
+        "philippe": 14.5,
+        "retailleau": 6,
+        "dupont_aignan": 2,
+        "le_pen": 34,
+        "zemmour": 3
+      }
+    },
+    {
+      "date": "2026-09-01",
+      "institute": "Cluster17",
+      "client": "Le Point",
+      "n": 1711,
+      "scores": {
+        "arthaud": 1,
+        "melenchon": 18,
+        "roussel": 2,
+        "tondelier": 2,
+        "glucksmann": 11.5,
+        "philippe": 18,
+        "retailleau": 7.5,
+        "dupont_aignan": 3,
+        "le_pen": 30,
+        "zemmour": 3.5
+      }
+    },
+    {
+      "date": "2026-08-28",
+      "institute": "Elabe",
+      "client": "BFM TV et La Tribune Dimanche",
+      "n": 1501,
+      "scores": {
+        "arthaud": 1.5,
+        "melenchon": 14,
+        "roussel": 3,
+        "tondelier": 3.5,
+        "glucksmann": 11.5,
+        "philippe": 17,
+        "retailleau": 6.5,
+        "dupont_aignan": 3,
+        "le_pen": 34,
+        "zemmour": 4
+      }
+    },
+    {
+      "date": "2026-08-25",
+      "institute": "Ifop",
+      "client": "LCI, Le Figaro et Sud Radio",
+      "n": 1598,
+      "scores": {
+        "arthaud": 0.5,
+        "melenchon": 16,
+        "roussel": 3,
+        "tondelier": 3,
+        "glucksmann": 11,
+        "attal": 8,
+        "philippe": 14.5,
+        "retailleau": 6,
+        "dupont_aignan": 1.5,
+        "le_pen": 33,
+        "zemmour": 3.5
+      }
+    },
+    {
       "date": "2026-08-19",
-      "institute": "Harris Interactive",
+      "institute": "Harris",
+      "client": "M6 et RTL",
       "n": 1764,
-      "scores": { "le_pen": 35, "melenchon": 16, "attal": 8, "philippe": 14, "glucksmann": 10, "retailleau": 6, "tondelier": 3, "roussel": 2 }
+      "scores": {
+        "arthaud": 1,
+        "melenchon": 17,
+        "roussel": 3,
+        "tondelier": 4,
+        "glucksmann": 8,
+        "attal": 14,
+        "retailleau": 9,
+        "dupont_aignan": 2,
+        "le_pen": 38,
+        "zemmour": 4
+      }
+    },
+    {
+      "date": "2026-07-24",
+      "institute": "Cluster17",
+      "client": "Le Grand Continent",
+      "n": 1506,
+      "scores": {
+        "arthaud": 1,
+        "melenchon": 18,
+        "roussel": 2,
+        "tondelier": 3,
+        "glucksmann": 10,
+        "philippe": 18,
+        "retailleau": 8,
+        "dupont_aignan": 3,
+        "le_pen": 30,
+        "zemmour": 4
+      }
     },
     {
       "date": "2026-07-10",
       "institute": "Elabe",
-      "n": 1500,
-      "scores": { "le_pen": 35, "melenchon": 16, "philippe": 16.5, "glucksmann": 10.5, "retailleau": 8, "tondelier": 3.5, "roussel": 2.5, "zemmour": 3 }
+      "client": "BFM TV et La Tribune Dimanche",
+      "n": 1503,
+      "scores": {
+        "arthaud": 1,
+        "melenchon": 16,
+        "roussel": 2.5,
+        "tondelier": 3.5,
+        "glucksmann": 10.5,
+        "philippe": 16.5,
+        "retailleau": 8,
+        "dupont_aignan": 1.5,
+        "le_pen": 35,
+        "zemmour": 3
+      }
+    },
+    {
+      "date": "2026-07-10",
+      "institute": "Verian",
+      "client": "L'Hémicycle",
+      "n": 1047,
+      "scores": {
+        "melenchon": 15,
+        "roussel": 2,
+        "glucksmann": 11,
+        "attal": 8,
+        "philippe": 17,
+        "retailleau": 7,
+        "le_pen": 37,
+        "zemmour": 3
+      }
     },
     {
       "date": "2026-07-09",
-      "institute": "Verian",
-      "n": 1000,
-      "scores": { "le_pen": 37, "melenchon": 15, "philippe": 17, "attal": 8, "glucksmann": 11, "retailleau": 7, "roussel": 2, "zemmour": 3 }
-    },
-    {
-      "date": "2026-07-08",
       "institute": "OpinionWay",
-      "n": 1001,
-      "scores": { "le_pen": 35, "melenchon": 13, "philippe": 18, "attal": 7, "glucksmann": 9, "retailleau": 8, "tondelier": 5, "zemmour": 3 }
-    },
-    {
-      "date": "2026-07-08",
-      "institute": "Harris Interactive",
-      "n": 1592,
-      "scores": { "le_pen": 36, "melenchon": 16, "attal": 16, "glucksmann": 8, "retailleau": 8, "tondelier": 5, "roussel": 3, "zemmour": 5, "dupont_aignan": 2 }
+      "client": "Les Échos et Radio Classique",
+      "n": 963,
+      "scores": {
+        "melenchon": 13,
+        "roussel": 2,
+        "tondelier": 5,
+        "glucksmann": 9,
+        "attal": 7,
+        "philippe": 18,
+        "retailleau": 8,
+        "le_pen": 35,
+        "zemmour": 3
+      }
     },
     {
       "date": "2026-07-08",
       "institute": "Ifop",
+      "client": "LCI et Le Figaro",
       "n": 984,
-      "scores": { "le_pen": 36, "melenchon": 15, "attal": 15, "glucksmann": 12, "retailleau": 10, "tondelier": 4, "roussel": 2, "zemmour": 3.5, "dupont_aignan": 2 }
+      "scores": {
+        "arthaud": 0.5,
+        "melenchon": 15,
+        "roussel": 2,
+        "tondelier": 4,
+        "glucksmann": 12,
+        "attal": 15,
+        "retailleau": 10,
+        "dupont_aignan": 2,
+        "le_pen": 36,
+        "zemmour": 3.5
+      }
     },
     {
-      "date": "2026-06-22",
+      "date": "2026-07-08",
+      "institute": "Harris",
+      "client": "M6 et RTL",
+      "n": 1592,
+      "scores": {
+        "arthaud": 1,
+        "melenchon": 16,
+        "roussel": 3,
+        "tondelier": 5,
+        "glucksmann": 8,
+        "attal": 16,
+        "retailleau": 8,
+        "dupont_aignan": 2,
+        "le_pen": 36,
+        "zemmour": 5
+      }
+    },
+    {
+      "date": "2026-06-24",
       "institute": "Ifop",
+      "client": "LCI, Le Figaro et Sud Radio",
       "n": 1415,
-      "scores": { "bardella": 36, "melenchon": 13, "philippe": 14, "glucksmann": 9, "attal": 8, "retailleau": 8, "tondelier": 2.5, "roussel": 3, "zemmour": 4, "dupont_aignan": 2 }
+      "scores": {
+        "arthaud": 0.5,
+        "melenchon": 13,
+        "roussel": 3,
+        "tondelier": 2.5,
+        "glucksmann": 9,
+        "attal": 8,
+        "philippe": 14,
+        "retailleau": 8,
+        "dupont_aignan": 2,
+        "bardella": 36,
+        "zemmour": 4
+      }
     },
     {
-      "date": "2026-06-10",
+      "date": "2026-06-11",
       "institute": "OpinionWay",
+      "client": "Le Journal du dimanche",
       "n": 1001,
-      "scores": { "bardella": 34, "melenchon": 16, "philippe": 19, "glucksmann": 16, "retailleau": 9, "zemmour": 3, "dupont_aignan": 2 }
+      "scores": {
+        "arthaud": 1,
+        "melenchon": 16,
+        "glucksmann": 16,
+        "philippe": 19,
+        "retailleau": 9,
+        "dupont_aignan": 2,
+        "le_pen": 34,
+        "zemmour": 3
+      }
+    },
+    {
+      "date": "2026-05-28",
+      "institute": "Ipsos",
+      "client": "Le Parisien",
+      "n": 1500,
+      "scores": {
+        "arthaud": 1,
+        "melenchon": 13,
+        "roussel": 3,
+        "tondelier": 4,
+        "glucksmann": 11,
+        "attal": 8.5,
+        "philippe": 13,
+        "retailleau": 7.5,
+        "dupont_aignan": 1.5,
+        "bardella": 33.5,
+        "zemmour": 4
+      }
+    },
+    {
+      "date": "2026-05-28",
+      "institute": "Ifop",
+      "client": "LCI, Le Figaro et Sud Radio",
+      "n": 1501,
+      "scores": {
+        "arthaud": 0.5,
+        "melenchon": 13,
+        "roussel": 2.5,
+        "tondelier": 4,
+        "glucksmann": 9,
+        "attal": 9,
+        "philippe": 14,
+        "retailleau": 8,
+        "dupont_aignan": 2,
+        "bardella": 34,
+        "zemmour": 4
+      }
     },
     {
       "date": "2026-05-27",
-      "institute": "Ipsos",
-      "n": 1500,
-      "scores": { "bardella": 33.5, "melenchon": 13, "philippe": 13, "glucksmann": 11, "attal": 8.5, "retailleau": 7.5, "tondelier": 4, "roussel": 3, "zemmour": 4, "dupont_aignan": 1.5 }
+      "institute": "Harris",
+      "client": "M6 et RTL",
+      "n": 1744,
+      "scores": {
+        "arthaud": 1,
+        "melenchon": 15,
+        "roussel": 3,
+        "tondelier": 3,
+        "glucksmann": 10,
+        "philippe": 17,
+        "retailleau": 9,
+        "dupont_aignan": 2,
+        "bardella": 34,
+        "zemmour": 6
+      }
     },
     {
-      "date": "2026-05-10",
-      "institute": "Elabe",
-      "n": 1504,
-      "scores": { "bardella": 35, "melenchon": 13, "philippe": 20, "glucksmann": 10, "retailleau": 7, "tondelier": 4.5, "roussel": 3, "zemmour": 3, "dupont_aignan": 2 }
-    },
-    {
-      "date": "2026-04-08",
-      "institute": "Ifop",
-      "n": 1100,
-      "scores": { "bardella": 34, "melenchon": 14, "philippe": 17, "glucksmann": 12, "retailleau": 9, "tondelier": 5, "roussel": 3, "zemmour": 4, "dupont_aignan": 2 }
-    },
-    {
-      "date": "2026-03-25",
+      "date": "2026-05-21",
       "institute": "Odoxa",
+      "client": "Public Sénat et la presse régionale",
+      "n": 1005,
+      "scores": {
+        "arthaud": 0.5,
+        "melenchon": 16,
+        "roussel": 2.5,
+        "tondelier": 4,
+        "glucksmann": 11,
+        "philippe": 17,
+        "retailleau": 9,
+        "dupont_aignan": 2,
+        "bardella": 32,
+        "zemmour": 6
+      }
+    },
+    {
+      "date": "2026-04-30",
+      "institute": "Harris",
+      "client": "M6 et RTL",
+      "n": 1725,
+      "scores": {
+        "arthaud": 1,
+        "melenchon": 12,
+        "roussel": 4,
+        "tondelier": 4,
+        "glucksmann": 11,
+        "philippe": 19,
+        "retailleau": 9,
+        "dupont_aignan": 1,
+        "bardella": 34,
+        "zemmour": 5
+      }
+    },
+    {
+      "date": "2026-03-27",
+      "institute": "Elabe",
+      "client": "BFM TV et La Tribune Dimanche",
+      "n": 1504,
+      "scores": {
+        "arthaud": 0.5,
+        "melenchon": 10.5,
+        "roussel": 3,
+        "tondelier": 4.5,
+        "glucksmann": 10.5,
+        "philippe": 20.5,
+        "villepin": 3,
+        "retailleau": 7,
+        "dupont_aignan": 2.5,
+        "bardella": 35,
+        "zemmour": 3
+      }
+    },
+    {
+      "date": "2026-03-26",
+      "institute": "Odoxa",
+      "client": "Public Sénat et la presse régionale",
       "n": 1299,
-      "scores": { "bardella": 34, "melenchon": 12, "philippe": 21, "glucksmann": 10, "retailleau": 8, "tondelier": 5, "roussel": 2, "zemmour": 5, "dupont_aignan": 2 }
+      "scores": {
+        "arthaud": 1,
+        "melenchon": 12,
+        "roussel": 2,
+        "tondelier": 5,
+        "glucksmann": 10,
+        "philippe": 21,
+        "retailleau": 8,
+        "dupont_aignan": 2,
+        "bardella": 34,
+        "zemmour": 5
+      }
     },
     {
       "date": "2026-03-22",
-      "institute": "Harris Interactive",
+      "institute": "Harris",
+      "client": "M6 et RTL",
       "n": 1062,
-      "scores": { "bardella": 35, "melenchon": 11, "philippe": 18, "glucksmann": 14, "retailleau": 7, "tondelier": 4, "roussel": 3, "zemmour": 5, "dupont_aignan": 2 }
+      "scores": {
+        "arthaud": 1,
+        "melenchon": 11,
+        "roussel": 3,
+        "tondelier": 4,
+        "glucksmann": 14,
+        "philippe": 18,
+        "retailleau": 7,
+        "dupont_aignan": 2,
+        "bardella": 35,
+        "zemmour": 5
+      }
     },
     {
-      "date": "2026-02-26",
+      "date": "2026-02-27",
       "institute": "Ifop",
+      "client": "Sud Radio et Le Figaro",
       "n": 1393,
-      "scores": { "bardella": 36, "melenchon": 11, "philippe": 16, "glucksmann": 10, "villepin": 3.5, "retailleau": 10, "tondelier": 4, "roussel": 2, "zemmour": 4, "dupont_aignan": 2.5 }
-    },
-    {
-      "date": "2026-01-15",
-      "institute": "Ifop",
-      "n": 1200,
-      "scores": { "bardella": 35, "melenchon": 12, "philippe": 18, "glucksmann": 11, "retailleau": 9, "tondelier": 4, "roussel": 2.5, "zemmour": 4, "dupont_aignan": 2 }
+      "scores": {
+        "arthaud": 1,
+        "melenchon": 11,
+        "roussel": 2,
+        "tondelier": 4,
+        "glucksmann": 10,
+        "philippe": 16,
+        "villepin": 3.5,
+        "retailleau": 10,
+        "dupont_aignan": 2.5,
+        "bardella": 36,
+        "zemmour": 4
+      }
     },
     {
       "date": "2025-11-20",
       "institute": "Odoxa",
+      "client": "Public Sénat et la presse régionale",
       "n": 1300,
-      "scores": { "bardella": 32, "melenchon": 13, "philippe": 20, "glucksmann": 12, "retailleau": 8, "tondelier": 5, "roussel": 2, "zemmour": 4.5, "dupont_aignan": 2 }
+      "scores": {
+        "arthaud": 1,
+        "melenchon": 12,
+        "roussel": 3,
+        "tondelier": 6.5,
+        "glucksmann": 14.5,
+        "attal": 11,
+        "retailleau": 10,
+        "dupont_aignan": 3,
+        "bardella": 36,
+        "zemmour": 3
+      }
     },
     {
-      "date": "2025-09-10",
-      "institute": "Harris Interactive",
-      "n": 1050,
-      "scores": { "bardella": 30, "melenchon": 14, "philippe": 19, "glucksmann": 13, "retailleau": 8, "tondelier": 5, "roussel": 2.5, "zemmour": 5, "dupont_aignan": 2 }
+      "date": "2025-11-20",
+      "institute": "Verian",
+      "client": "L'Hémicycle",
+      "n": 938,
+      "scores": {
+        "melenchon": 12,
+        "roussel": 3,
+        "tondelier": 5,
+        "glucksmann": 13,
+        "philippe": 17,
+        "retailleau": 7.5,
+        "dupont_aignan": 2,
+        "bardella": 36.5,
+        "zemmour": 4
+      }
     },
     {
-      "date": "2025-06-12",
+      "date": "2025-10-31",
+      "institute": "Elabe",
+      "client": "BFM TV et La Tribune Dimanche",
+      "n": 1396,
+      "scores": {
+        "arthaud": 1,
+        "melenchon": 12,
+        "roussel": 3,
+        "tondelier": 5.5,
+        "hollande": 6.5,
+        "philippe": 19,
+        "villepin": 4,
+        "dupont_aignan": 2.5,
+        "bardella": 35,
+        "zemmour": 6
+      }
+    },
+    {
+      "date": "2025-10-07",
+      "institute": "Harris",
+      "client": "RTL",
+      "n": 1289,
+      "scores": {
+        "arthaud": 1,
+        "melenchon": 14,
+        "roussel": 3,
+        "tondelier": 3,
+        "glucksmann": 12,
+        "philippe": 15,
+        "retailleau": 10,
+        "dupont_aignan": 1,
+        "bardella": 35,
+        "zemmour": 6
+      }
+    },
+    {
+      "date": "2025-10-01",
+      "institute": "Cluster17",
+      "client": "Le Point",
+      "n": 1531,
+      "scores": {
+        "arthaud": 1.5,
+        "melenchon": 14,
+        "roussel": 4,
+        "faure": 8,
+        "philippe": 19.5,
+        "retailleau": 13,
+        "dupont_aignan": 4.5,
+        "bardella": 30,
+        "zemmour": 5.5
+      }
+    },
+    {
+      "date": "2025-09-25",
       "institute": "Ifop",
-      "n": 1400,
-      "scores": { "bardella": 28, "melenchon": 15, "philippe": 18, "glucksmann": 14, "retailleau": 7, "tondelier": 6, "roussel": 3, "zemmour": 5, "dupont_aignan": 2 }
+      "client": "L'Opinion et Sud Radio",
+      "n": 1127,
+      "scores": {
+        "arthaud": 2,
+        "melenchon": 13,
+        "roussel": 4,
+        "glucksmann": 16,
+        "villepin": 6,
+        "retailleau": 13,
+        "dupont_aignan": 3,
+        "bardella": 35,
+        "zemmour": 5
+      }
+    },
+    {
+      "date": "2025-05-20",
+      "institute": "Ifop",
+      "client": "Le Figaro et Sud Radio",
+      "n": 1114,
+      "scores": {
+        "arthaud": 1,
+        "melenchon": 13,
+        "roussel": 3.5,
+        "tondelier": 4.5,
+        "faure": 4.5,
+        "philippe": 21,
+        "retailleau": 16,
+        "dupont_aignan": 2,
+        "bardella": 31,
+        "zemmour": 3.5
+      }
+    },
+    {
+      "date": "2025-05-19",
+      "institute": "Harris",
+      "client": "LCI",
+      "n": 1217,
+      "scores": {
+        "arthaud": 1,
+        "melenchon": 15,
+        "roussel": 3,
+        "tondelier": 3,
+        "glucksmann": 11,
+        "attal": 15,
+        "retailleau": 16,
+        "le_pen": 31,
+        "zemmour": 5
+      }
+    },
+    {
+      "date": "2025-04-30",
+      "institute": "Ifop",
+      "client": "Hexagone",
+      "n": 1838,
+      "scores": {
+        "arthaud": 0.5,
+        "melenchon": 10,
+        "roussel": 2,
+        "tondelier": 4,
+        "glucksmann": 10,
+        "philippe": 21,
+        "retailleau": 9,
+        "dupont_aignan": 2,
+        "le_pen": 32,
+        "zemmour": 4
+      }
+    },
+    {
+      "date": "2025-04-25",
+      "institute": "Harris",
+      "client": "Regards",
+      "n": 1189,
+      "scores": {
+        "arthaud": 3,
+        "melenchon": 26,
+        "roussel": 26,
+        "tondelier": 26,
+        "dupont_aignan": 2,
+        "zemmour": 3
+      }
+    },
+    {
+      "date": "2025-04-24",
+      "institute": "Odoxa",
+      "client": "Public Sénat et la presse régionale",
+      "n": 1005,
+      "scores": {
+        "arthaud": 1,
+        "poutou": 2,
+        "melenchon": 12,
+        "roussel": 3,
+        "tondelier": 4,
+        "glucksmann": 12,
+        "philippe": 20,
+        "retailleau": 9.5,
+        "dupont_aignan": 2,
+        "bardella": 31.5,
+        "zemmour": 3
+      }
+    },
+    {
+      "date": "2025-04-04",
+      "institute": "Elabe",
+      "client": "BFM TV et La Tribune Dimanche",
+      "n": 1413,
+      "scores": {
+        "arthaud": 1.5,
+        "poutou": 2,
+        "melenchon": 10.5,
+        "roussel": 5.5,
+        "tondelier": 4.5,
+        "faure": 4,
+        "attal": 18,
+        "villepin": 5,
+        "wauquiez": 4.5,
+        "dupont_aignan": 4,
+        "bardella": 35.5,
+        "zemmour": 5
+      }
+    },
+    {
+      "date": "2025-03-31",
+      "institute": "Harris",
+      "client": "RTL",
+      "n": 1162,
+      "scores": {
+        "arthaud": 1,
+        "poutou": 1,
+        "melenchon": 13,
+        "roussel": 4,
+        "tondelier": 4,
+        "faure": 5,
+        "philippe": 25,
+        "wauquiez": 4,
+        "dupont_aignan": 2,
+        "bardella": 36,
+        "zemmour": 5
+      }
+    },
+    {
+      "date": "2025-03-26",
+      "institute": "Ifop",
+      "client": "Le Journal du dimanche",
+      "n": 1119,
+      "scores": {
+        "arthaud": 1,
+        "poutou": 1,
+        "melenchon": 13,
+        "roussel": 3,
+        "tondelier": 3,
+        "faure": 5,
+        "philippe": 21,
+        "retailleau": 11,
+        "dupont_aignan": 3,
+        "le_pen": 34,
+        "zemmour": 5
+      }
+    },
+    {
+      "date": "2024-12-09",
+      "institute": "Ifop",
+      "client": "Le Figaro Magazine et Sud Radio",
+      "n": 1101,
+      "scores": {
+        "arthaud": 1,
+        "poutou": 0.5,
+        "roussel": 3,
+        "melenchon": 12,
+        "faure": 5,
+        "tondelier": 4.5,
+        "attal": 20,
+        "wauquiez": 8,
+        "lassalle": 1,
+        "dupont_aignan": 3,
+        "le_pen": 38,
+        "zemmour": 4
+      }
+    },
+    {
+      "date": "2024-09-12",
+      "institute": "OpinionWay",
+      "client": "POLLitics",
+      "n": 1009,
+      "scores": {
+        "roussel": 4,
+        "melenchon": 10,
+        "faure": 14,
+        "tondelier": 1,
+        "philippe": 26,
+        "wauquiez": 5,
+        "le_pen": 35,
+        "zemmour": 5
+      }
+    },
+    {
+      "date": "2024-09-09",
+      "institute": "Ifop",
+      "client": "Sud Radio et Le Figaro Magazine",
+      "n": 1204,
+      "scores": {
+        "arthaud": 1,
+        "poutou": 1,
+        "roussel": 6,
+        "melenchon": 10,
+        "faure": 7,
+        "tondelier": 5,
+        "attal": 22,
+        "wauquiez": 5,
+        "lassalle": 3,
+        "dupont_aignan": 2,
+        "le_pen": 35,
+        "zemmour": 3
+      }
+    },
+    {
+      "date": "2024-07-08",
+      "institute": "Harris",
+      "client": "Challenges, M6 et RTL",
+      "n": 2496,
+      "scores": {
+        "arthaud": 1,
+        "poutou": 2,
+        "roussel": 3,
+        "melenchon": 15,
+        "faure": 14,
+        "tondelier": 3,
+        "attal": 20,
+        "wauquiez": 5,
+        "dupont_aignan": 2,
+        "le_pen": 31,
+        "zemmour": 4
+      }
+    },
+    {
+      "date": "2024-04-18",
+      "institute": "Ifop",
+      "client": "Le Figaro Magazine et Sud Radio",
+      "n": 1090,
+      "scores": {
+        "arthaud": 1,
+        "poutou": 2,
+        "roussel": 4,
+        "melenchon": 14,
+        "faure": 4,
+        "tondelier": 3,
+        "attal": 20,
+        "wauquiez": 7,
+        "lassalle": 2,
+        "dupont_aignan": 2,
+        "le_pen": 35,
+        "zemmour": 6
+      }
+    },
+    {
+      "date": "2024-04-05",
+      "institute": "Cluster17",
+      "client": "Picardie Debout",
+      "n": 1713,
+      "scores": {
+        "poutou": 2,
+        "roussel": 29,
+        "melenchon": 29,
+        "faure": 29,
+        "tondelier": 29,
+        "philippe": 25,
+        "wauquiez": 4.5,
+        "dupont_aignan": 3,
+        "le_pen": 30,
+        "zemmour": 6.5
+      }
+    },
+    {
+      "date": "2024-02-01",
+      "institute": "Ifop",
+      "client": "Valeurs actuelles",
+      "n": 1081,
+      "scores": {
+        "arthaud": 1.5,
+        "poutou": 1.5,
+        "roussel": 4,
+        "melenchon": 14,
+        "faure": 2,
+        "tondelier": 2,
+        "attal": 22,
+        "wauquiez": 5.5,
+        "lassalle": 3,
+        "dupont_aignan": 2.5,
+        "le_pen": 36,
+        "zemmour": 6
+      }
+    },
+    {
+      "date": "2024-01-10",
+      "institute": "Ifop",
+      "client": "Le Journal du dimanche",
+      "n": 1144,
+      "scores": {
+        "arthaud": 1,
+        "poutou": 2,
+        "roussel": 5,
+        "melenchon": 14.5,
+        "faure": 4,
+        "tondelier": 1,
+        "attal": 24,
+        "wauquiez": 6,
+        "lassalle": 2.5,
+        "dupont_aignan": 3,
+        "le_pen": 28,
+        "zemmour": 9
+      }
+    },
+    {
+      "date": "2023-10-25",
+      "institute": "Ifop",
+      "client": "Le Figaro Magazine et Sud Radio",
+      "n": 1084,
+      "scores": {
+        "arthaud": 1,
+        "poutou": 2,
+        "roussel": 6,
+        "melenchon": 14,
+        "faure": 4,
+        "tondelier": 1,
+        "philippe": 25,
+        "wauquiez": 5,
+        "lassalle": 2.5,
+        "dupont_aignan": 2,
+        "le_pen": 31,
+        "zemmour": 6.5
+      }
+    },
+    {
+      "date": "2023-09-04",
+      "institute": "Harris",
+      "client": "Challenges",
+      "n": 2525,
+      "scores": {
+        "arthaud": 1,
+        "poutou": 2,
+        "roussel": 6,
+        "melenchon": 16,
+        "philippe": 22,
+        "wauquiez": 5,
+        "dupont_aignan": 2,
+        "le_pen": 30,
+        "zemmour": 6
+      }
+    },
+    {
+      "date": "2023-04-13",
+      "institute": "OpinionWay",
+      "client": "POLLitics",
+      "n": 965,
+      "scores": {
+        "arthaud": 1,
+        "poutou": 3,
+        "melenchon": 17,
+        "faure": 6,
+        "philippe": 32,
+        "wauquiez": 7,
+        "le_pen": 23,
+        "zemmour": 9
+      }
+    },
+    {
+      "date": "2023-04-07",
+      "institute": "Harris",
+      "client": "Challenges",
+      "n": 1320,
+      "scores": {
+        "arthaud": 1,
+        "poutou": 2,
+        "roussel": 4,
+        "melenchon": 16,
+        "philippe": 24,
+        "wauquiez": 5,
+        "dupont_aignan": 2,
+        "le_pen": 30,
+        "zemmour": 7
+      }
+    },
+    {
+      "date": "2023-03-31",
+      "institute": "Ifop",
+      "client": "Le Figaro Magazine et Sud Radio",
+      "n": 1105,
+      "scores": {
+        "arthaud": 1,
+        "poutou": 2.5,
+        "roussel": 5,
+        "melenchon": 17,
+        "faure": 3,
+        "tondelier": 1,
+        "philippe": 26,
+        "wauquiez": 5,
+        "lassalle": 2,
+        "dupont_aignan": 2.5,
+        "le_pen": 29,
+        "zemmour": 6
+      }
     }
   ]
 }
