@@ -1,13 +1,13 @@
 {
-  "lastUpdated": "2026-12-15",
+  "lastUpdated": "2026-12-21",
   "kpis": {
     "foodInflation": 1.8,
     "debtPctGdp": 115.7,
     "purchasingPowerChange": 0.8,
     "housingMultiplier": 2.7,
-    "gdpPerCapitaUsd": 48986,
+    "gdpPerCapitaUsd": 48985,
     "unemploymentRate": 7.5,
-    "population": 68.7
+    "population": 69
   },
   "charts": {
     "inflation": {
@@ -261,11 +261,11 @@
         41418,
         40408,
         39170,
-        43725,
-        40989,
-        44700,
-        46103,
-        48986
+        43682,
+        40941,
+        44697,
+        46194,
+        48985
       ]
     },
     "unemployment": {
