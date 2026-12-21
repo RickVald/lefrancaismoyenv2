@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-21",
   "source": "Wikipedia — Liste de sondages sur l'élection présidentielle française de 2027",
   "source_url": "https://fr.wikipedia.org/wiki/Liste_de_sondages_sur_l%27%C3%A9lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2027",
   "candidates": {
@@ -66,6 +66,86 @@
     }
   },
   "polls": [
+    {
+      "date": "2026-12-17",
+      "institute": "Harris",
+      "client": "M6, RTL et L'Express",
+      "n": 2059,
+      "scores": {
+        "arthaud": 1,
+        "melenchon": 19,
+        "roussel": 1,
+        "glucksmann": 10,
+        "attal": 5,
+        "philippe": 6,
+        "villepin": 2,
+        "retailleau": 3,
+        "lisnard": 17,
+        "dupont_aignan": 1,
+        "le_pen": 31,
+        "zemmour": 3
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "institute": "Ifop",
+      "client": "LCI, Le Figaro et Sud Radio",
+      "n": 1605,
+      "scores": {
+        "arthaud": 0.5,
+        "melenchon": 19,
+        "roussel": 2,
+        "glucksmann": 11.5,
+        "attal": 3,
+        "philippe": 6,
+        "villepin": 1.5,
+        "retailleau": 2.5,
+        "lisnard": 17,
+        "dupont_aignan": 1,
+        "le_pen": 31.5,
+        "zemmour": 2.5
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "institute": "OpinionWay",
+      "client": "CNews",
+      "n": 1032,
+      "scores": {
+        "melenchon": 19,
+        "roussel": 1,
+        "glucksmann": 12,
+        "attal": 2,
+        "philippe": 7,
+        "villepin": 2,
+        "retailleau": 3,
+        "lisnard": 18,
+        "dupont_aignan": 1,
+        "le_pen": 32,
+        "zemmour": 2
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "institute": "YouGov",
+      "client": "Le HuffPost",
+      "n": 1045,
+      "scores": {
+        "arthaud": 1,
+        "melenchon": 13,
+        "roussel": 2,
+        "tondelier": 2,
+        "glucksmann": 12,
+        "attal": 3,
+        "philippe": 6,
+        "villepin": 2,
+        "retailleau": 4,
+        "lisnard": 14,
+        "dupont_aignan": 2,
+        "le_pen": 32,
+        "zemmour": 4
+      }
+    },
     {
       "date": "2026-12-11",
       "institute": "Elabe",
