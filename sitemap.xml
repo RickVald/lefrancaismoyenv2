@@ -4,7 +4,7 @@
 
   <url>
     <loc>https://le-francais-moyen.com/</loc>
-    <lastmod>2026-07-21</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -16,14 +16,14 @@
 
   <url>
     <loc>https://le-francais-moyen.com/budget/</loc>
-    <lastmod>2026-05-10</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.90</priority>
   </url>
 
   <url>
     <loc>https://le-francais-moyen.com/dette/</loc>
-    <lastmod>2026-07-21</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.88</priority>
   </url>
@@ -58,14 +58,14 @@
 
   <url>
     <loc>https://le-francais-moyen.com/elections/sondages-2027/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.92</priority>
   </url>
 
   <url>
     <loc>https://le-francais-moyen.com/elections/affaires-judiciaires-2027/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.88</priority>
   </url>
@@ -79,21 +79,21 @@
 
   <url>
     <loc>https://le-francais-moyen.com/programmes/le-pen-2027/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
 
   <url>
     <loc>https://le-francais-moyen.com/programmes/lisnard-2027/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
 
   <url>
     <loc>https://le-francais-moyen.com/programmes/melenchon-2027/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
@@ -135,7 +135,7 @@
 
   <url>
     <loc>https://le-francais-moyen.com/services/</loc>
-    <lastmod>2026-05-07</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
@@ -163,7 +163,7 @@
 
   <url>
     <loc>https://le-francais-moyen.com/questions/combien-coute-l-etat</loc>
-    <lastmod>2026-05-10</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
@@ -184,7 +184,7 @@
 
   <url>
     <loc>https://le-francais-moyen.com/weekly/latest</loc>
-    <lastmod>2026-07-21</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.70</priority>
   </url>
@@ -198,7 +198,7 @@
 
   <url>
     <loc>https://le-francais-moyen.com/autoroutes/</loc>
-    <lastmod>2026-05-10</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
@@ -219,7 +219,7 @@
 
   <url>
     <loc>https://le-francais-moyen.com/fonctionnaires/</loc>
-    <lastmod>2026-05-10</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.88</priority>
   </url>
@@ -254,28 +254,28 @@
 
   <url>
     <loc>https://le-francais-moyen.com/a-propos/</loc>
-    <lastmod>2026-05-26</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.70</priority>
   </url>
 
   <url>
     <loc>https://le-francais-moyen.com/questions/pourquoi-la-france-est-endettee</loc>
-    <lastmod>2026-05-15</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
 
   <url>
     <loc>https://le-francais-moyen.com/questions/combien-y-a-t-il-de-fonctionnaires-en-france</loc>
-    <lastmod>2026-05-15</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
 
   <url>
     <loc>https://le-francais-moyen.com/questions/la-france-peut-elle-faire-faillite</loc>
-    <lastmod>2026-05-15</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
@@ -373,7 +373,7 @@
 
   <url>
     <loc>https://le-francais-moyen.com/questions/quelle-est-la-difference-entre-la-dette-et-le-deficit</loc>
-    <lastmod>2026-05-26</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
@@ -471,7 +471,7 @@
 
   <url>
     <loc>https://le-francais-moyen.com/questions/pourquoi-les-peages-augmentent-ils-en-france</loc>
-    <lastmod>2026-05-15</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
@@ -492,7 +492,7 @@
 
   <url>
     <loc>https://le-francais-moyen.com/fiscalite/</loc>
-    <lastmod>2026-05-21</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.88</priority>
   </url>
@@ -520,21 +520,21 @@
 
   <url>
     <loc>https://le-francais-moyen.com/questions/quel-est-le-deficit-de-la-france</loc>
-    <lastmod>2026-05-21</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.92</priority>
   </url>
 
   <url>
     <loc>https://le-francais-moyen.com/questions/quelle-est-la-dette-de-la-france</loc>
-    <lastmod>2026-07-21</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.90</priority>
   </url>
 
   <url>
     <loc>https://le-francais-moyen.com/questions/quel-est-le-smic-net-en-france</loc>
-    <lastmod>2026-05-21</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.88</priority>
   </url>
@@ -555,63 +555,63 @@
 
   <url>
     <loc>https://le-francais-moyen.com/questions/quel-est-le-salaire-moyen-en-france</loc>
-    <lastmod>2026-05-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.92</priority>
   </url>
 
   <url>
     <loc>https://le-francais-moyen.com/questions/quel-est-le-taux-d-inflation-en-france</loc>
-    <lastmod>2026-05-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.92</priority>
   </url>
 
   <url>
     <loc>https://le-francais-moyen.com/outils/calculateur-inflation-salaire</loc>
-    <lastmod>2026-05-21</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.88</priority>
   </url>
 
   <url>
     <loc>https://le-francais-moyen.com/questions/qui-detient-la-dette-francaise</loc>
-    <lastmod>2026-05-26</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.90</priority>
   </url>
 
   <url>
     <loc>https://le-francais-moyen.com/questions/combien-coutent-les-interets-de-la-dette</loc>
-    <lastmod>2026-05-26</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.90</priority>
   </url>
 
   <url>
     <loc>https://le-francais-moyen.com/questions/dette-publique-depuis-1974</loc>
-    <lastmod>2026-05-26</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.88</priority>
   </url>
 
   <url>
     <loc>https://le-francais-moyen.com/questions/dette-france-allemagne</loc>
-    <lastmod>2026-05-26</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.88</priority>
   </url>
 
   <url>
     <loc>https://le-francais-moyen.com/questions/comment-reduire-la-dette-francaise</loc>
-    <lastmod>2026-05-26</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.88</priority>
   </url>
 
   <url>
     <loc>https://le-francais-moyen.com/questions/dette-france-par-habitant</loc>
-    <lastmod>2026-07-21</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.90</priority>
   </url>
@@ -625,56 +625,56 @@
 
   <url>
     <loc>https://le-francais-moyen.com/widget-dette-publique-france/</loc>
-    <lastmod>2026-07-21</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.88</priority>
   </url>
 
   <url>
     <loc>https://le-francais-moyen.com/questions/dette-france-italie-grece</loc>
-    <lastmod>2026-05-26</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.88</priority>
   </url>
 
   <url>
     <loc>https://le-francais-moyen.com/questions/pourquoi-la-dette-augmente</loc>
-    <lastmod>2026-07-21</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.90</priority>
   </url>
 
   <url>
     <loc>https://le-francais-moyen.com/questions/sources-dette-publique-france</loc>
-    <lastmod>2026-07-21</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
 
   <url>
     <loc>https://le-francais-moyen.com/questions/comment-est-calculee-la-dette-publique</loc>
-    <lastmod>2026-05-31</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
   </url>
 
   <url>
     <loc>https://le-francais-moyen.com/questions/pourquoi-la-france-ne-rembourse-pas-sa-dette</loc>
-    <lastmod>2026-05-31</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
   </url>
 
   <url>
     <loc>https://le-francais-moyen.com/questions/dette-publique-france-2026</loc>
-    <lastmod>2026-05-31</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
 
   <url>
     <loc>https://le-francais-moyen.com/questions/nombre-de-taxes-en-france</loc>
-    <lastmod>2026-06-07</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.80</priority>
   </url>
@@ -688,7 +688,7 @@
 
   <url>
     <loc>https://le-francais-moyen.com/questions/pouvoir-dachat-reel-comparaison-internationale</loc>
-    <lastmod>2026-05-31</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
@@ -821,14 +821,14 @@
 
   <url>
     <loc>https://le-francais-moyen.com/questions/creanciers-dette-france-qui-finance</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
   </url>
 
   <url>
     <loc>https://le-francais-moyen.com/questions/effet-boule-de-neige-dette-france</loc>
-    <lastmod>2026-07-11</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
   </url>

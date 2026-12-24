@@ -152,19 +152,19 @@ var LFM_THREADS = {
   ],
 
   autoroutes: [
-    `Les autoroutes françaises privatisées en 2006 pour 14,8 milliards d'euros.\nDepuis, les concessionnaires ont versé plus de 50 milliards de dividendes.\nEt les tarifs ont augmenté de +84 % en 18 ans.\n\nThread 👇`,
+    `Les autoroutes françaises privatisées en 2006 pour 14,8 milliards d'euros.\nDepuis, les concessionnaires ont versé plus de 50 milliards de dividendes.\nEt les tarifs ont augmenté de 41 % en 20 ans.\n\nThread 👇`,
 
     `Les 3 grands groupes :\n🏦 Vinci Autoroutes (ASF, Escota, Cofiroute)\n🏦 APRR/AREA (Eiffage)\n🏦 Sanef/SAPN (AXA puis Abertis)\n\nBénéfices nets cumulés 2023 : ~4,8 Md€\nMarges nettes : 25 à 35 %\n\nUn monopole naturel vendu à des actionnaires privés.`,
 
-    `L'évolution des tarifs depuis la privatisation :\n\n2006 → 2024 : +84 % cumulés\nInflation sur la même période : +47 %\n\nSoit +37 points au-dessus de l'inflation.\n\nL'État régule les hausses annuelles via l'ART.\nMais les hausses sont structurellement supérieures à l'inflation.`,
+    `L'évolution des tarifs depuis la privatisation :\n\n+41 % en 20 ans (hausse de 2,5 % en février 2027 comprise)\nInflation depuis 2006 : +39 %\n\nLes péages ont suivi les prix.\nLa rente vient des marges, pas d'une explosion des tarifs.`,
 
-    `Ce que dit la Cour des comptes (rapport 2020) :\n\n"Les concessions ont généré des rentabilités très supérieures aux prévisions initiales."\n"L'État a mal négocié les conditions de cession en 2006."\n"Le retour à la concurrence est difficile — concessions jusqu'en 2036-2052."\n\nOn est coincés pour 25 ans minimum.`,
+    `Ce que dit la Cour des comptes (rapport 2020) :\n\n"Les concessions ont généré des rentabilités très supérieures aux prévisions initiales."\n"L'État a mal négocié les conditions de cession en 2006."\n"Le retour à la concurrence est difficile — concessions jusqu'en 2031-2036."\n\nLes premières concessions expirent en 2031.`,
 
-    `La comparaison européenne :\n\n🇩🇪 Allemagne : autoroutes GRATUITES (financement par l'impôt)\n🇮🇹 Italie : concessions partiellement publiques\n🇪🇸 Espagne : a renationalisé des tronçons après faillite\n🇫🇷 France : 9 300 km privatisés jusqu'en 2052\n\nDes infrastructures construites avec l'argent public.\nDes profits qui vont au privé.`,
+    `La comparaison européenne :\n\n🇩🇪 Allemagne : autoroutes GRATUITES (financement par l'impôt)\n🇮🇹 Italie : concessions partiellement publiques\n🇪🇸 Espagne : a renationalisé des tronçons après faillite\n🇫🇷 France : 9 300 km privatisés jusqu'en 2031-2036\n\nDes infrastructures construites avec l'argent public.\nDes profits qui vont au privé.`,
 
     `📊 POLL — La privatisation des autoroutes, c'est :\n\nA) Une erreur historique — il faut racheter\nB) Normal — l'État gère mal les entreprises\nC) Acceptable si les tarifs sont encadrés\nD) Indifférent — je n'utilise pas l'autoroute`,
 
-    `14,8 Md€ encaissés en 2006.\n+50 Md€ de dividendes versés depuis.\n+84 % de hausses tarifaires.\nConcessions jusqu'en 2036-2052.\n\nDu point de vue de l'État : le pire deal de la Ve République.\nDu point de vue des actionnaires : le meilleur.\n\nSources : Cour des comptes 2020, ART, bilans 2023.\nRT 🔁\n👉 le-francais-moyen.com/autoroutes/`
+    `14,8 Md€ encaissés en 2006.\n+50 Md€ de dividendes versés depuis.\n+41 % de hausses tarifaires.\nConcessions jusqu'en 2031-2036.\n\nDu point de vue de l'État : le pire deal de la Ve République.\nDu point de vue des actionnaires : le meilleur.\n\nSources : Cour des comptes 2020, ART, bilans 2023.\nRT 🔁\n👉 le-francais-moyen.com/autoroutes/`
   ],
 
   sante: [

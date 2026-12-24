@@ -3,8 +3,8 @@
     "site": "Le Français Moyen",
     "url": "https://le-francais-moyen.com",
     "description": "Chiffres clés de la dette publique et des finances publiques françaises — données officielles INSEE, Eurostat, Banque de France, AFT.",
-    "last_updated": "2026-12-15",
-    "next_update": "2026-12-31",
+    "last_updated": "2026-12-24",
+    "next_update": "2027-03-31",
     "update_frequency": "Trimestrielle (publication INSEE T+90 jours)",
     "license": "Données source sous licence Etalab Open Licence",
     "contact": "https://le-francais-moyen.com/a-propos/",
@@ -14,32 +14,40 @@
     "label": "Dette publique brute des administrations publiques (norme Maastricht)",
     "perimetre": "Ensemble des administrations publiques (APU) — État + collectivités + sécurité sociale + ODAC",
     "norme": "SEC 2010 / Règlement européen sur la procédure concernant les déficits excessifs",
-    "source": "INSEE — Informations rapides n° 239, dette trimestrielle de Maastricht, T2 2026",
-    "source_url": "https://www.insee.fr/fr/statistiques/9053525",
-    "date_publication": "2026-09-29",
-    "periode_reference": "T2 2026 (30 juin 2026)",
-    "montant_milliards_eur": 3595.5,
-    "ratio_pib_pct": 119.0,
-    "par_habitant_eur": 52000,
-    "par_actif_eur": 101700,
-    "par_contribuable_eur": 147200,
+    "source": "INSEE — Informations rapides n° 312, dette trimestrielle de Maastricht, T3 2026",
+    "source_url": "https://www.insee.fr/fr/statistiques/9203481",
+    "date_publication": "2026-12-18",
+    "periode_reference": "T3 2026 (30 septembre 2026)",
+    "montant_milliards_eur": 3631.2,
+    "ratio_pib_pct": 119.6,
+    "par_habitant_eur": 52500,
+    "par_actif_eur": 102700,
+    "par_contribuable_eur": 148700,
     "seuil_maastricht_pib_pct": 60,
-    "ecart_seuil_maastricht_pts": 59.0,
+    "ecart_seuil_maastricht_pts": 59.6,
     "rythme_annualise_eur_par_seconde": 4832,
     "t4_2025": {
       "montant_milliards_eur": 3460.5,
       "ratio_pib_pct": 115.6,
       "date_publication": "2026-03-27"
     },
-    "note": "Stock T2 2026 : 3 595,5 Md€ au 30 juin 2026 (INSEE, publié le 29 septembre 2026), soit +59,6 Md€ sur le trimestre. Par habitant : 3 595,5 Md€ ÷ 69,1 M habitants (INSEE, 1er janvier 2026). Rythme du compteur pédagogique : déficit 2025 de 152,5 Md€ ÷ 31 536 000 s = 4 832 €/s. La variation trimestrielle de dette ne se déduit pas directement du déficit (ajustements stock-flux, trésorerie).",
+    "note": "Stock T3 2026 : 3 631,2 Md€ au 30 septembre 2026 (INSEE, publié le 18 décembre 2026), soit +37,4 Md€ sur le trimestre (T2 révisé à 3 593,8 Md€). Par habitant : ÷ 69,1 M habitants (INSEE, 1er janvier 2026). Rythme du compteur pédagogique : déficit 2025 de 152,5 Md€ ÷ 31 536 000 s = 4 832 €/s. La variation trimestrielle de dette ne se déduit pas directement du déficit.",
     "evolution_t1_2026_t2_2026_milliards": 59.6,
-    "dette_nette_milliards_eur": 3366.8,
-    "dette_nette_ratio_pib_pct": 111.4,
+    "dette_nette_milliards_eur": 3409.8,
+    "dette_nette_ratio_pib_pct": 112.3,
     "t1_2026": {
       "montant_milliards_eur": 3536.1,
       "ratio_pib_pct": 117.5,
       "date_publication": "2026-06-25"
-    }
+    },
+    "t2_2026": {
+      "montant_milliards_eur": 3595.5,
+      "ratio_pib_pct": 119.0,
+      "date_publication": "2026-09-29",
+      "revise_milliards_eur": 3593.8,
+      "revise_ratio_pib_pct": 118.9
+    },
+    "evolution_t2_2026_t3_2026_milliards": 37.4
   },
   "deficit_public": {
     "label": "Déficit public des administrations publiques",
@@ -153,6 +161,11 @@
         "annee": 2026,
         "trimestre": "T2",
         "ratio_pib_pct": 119.0
+      },
+      {
+        "annee": 2026,
+        "trimestre": "T3",
+        "ratio_pib_pct": 119.6
       }
     ]
   },
@@ -236,21 +249,21 @@
   },
   "conjoncture": {
     "label": "Derniers indicateurs conjoncturels (INSEE)",
-    "date_maj": "2026-12-15",
+    "date_maj": "2026-12-24",
     "pib_t3_2026_variation_pct": -0.2,
     "pib_t3_2026_source": "INSEE, comptes trimestriels, résultats détaillés du 27 novembre 2026 (1re estimation : -0,1 %)",
     "acquis_croissance_2026_pct": 0.1,
     "chomage_bit_t3_2026_pct": 8.2,
     "chomage_source": "INSEE, Informations rapides du 10 novembre 2026",
     "chomage_prochaine_publication": "2027-02-16",
-    "inflation_ipc_novembre_2026_pct": 2.9,
-    "inflation_source": "INSEE, estimation provisoire du 27 novembre 2026 (IPCH : 3,2 %)",
+    "inflation_ipc_novembre_2026_pct": 2.8,
+    "inflation_source": "INSEE, Informations rapides n° 297, résultats définitifs (IPCH : 3,1 %)",
     "smic_horaire_brut_eur": 12.51,
     "smic_depuis": "2026-12-01",
     "smic_source": "Décret n° 2026-1082 du 25 novembre 2026"
   },
   "budget_2027": {
-    "statut": "PLF 2027 adopté par le Sénat le 9 décembre 2026 ; échec de la CMP ; adoption définitive visée pour le 18 décembre 2026 (recours au 49.3 annoncé)",
+    "statut": "PLF et PLFSS 2027 définitivement adoptés le 18 décembre 2026 (49.3) ; promulgation attendue après décision du Conseil constitutionnel",
     "objectif_deficit_2027_pct_pib": 5.0,
     "deficit_2026_attendu_pct_pib": 5.4,
     "prevision_croissance_2027_pct": 0.5
