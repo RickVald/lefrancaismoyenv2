@@ -4,15 +4,15 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>Horloge de la dette française en direct 2026 — compteur temps réel</title>
-  <meta name="description" content="Regardez la dette publique française augmenter en direct : +4 800 €/seconde. 3 631 Md€ au compteur, 52 500 € par habitant. Données INSEE T3 2026 · Banque de France.">
+  <meta name="description" content="Combien doit la France à cette seconde ? L'horloge de la dette publique tourne en direct : +4 832 € par seconde, 119,6 % du PIB, 52 500 € par habitant (INSEE).">
   <meta property="article:published_time" content="2026-05-07T00:00:00+02:00">
   <meta property="article:modified_time" content="2026-12-24T00:00:00+02:00">
   <link rel="canonical" href="https://le-francais-moyen.com/dette/">
   <link rel="alternate" hreflang="fr" href="https://le-francais-moyen.com/dette/">
   <link rel="alternate" hreflang="en" href="https://le-francais-moyen.com/dette/">
   <link rel="alternate" hreflang="x-default" href="https://le-francais-moyen.com/dette/">
-  <meta property="og:title" content="Horloge &amp; compteur de la dette française en direct — 3 631 Md€, 51 200 €/hab">
-  <meta property="og:description" content="+4 800 € par seconde. 52 500 € par habitant. Regardez la dette publique française augmenter en direct.">
+  <meta property="og:title" content="Horloge &amp; compteur de la dette française en direct — 3 631 Md€, 52 500 €/hab">
+  <meta property="og:description" content="Combien doit la France à cette seconde ? L'horloge de la dette publique tourne en direct : +4 832 € par seconde, 119,6 % du PIB, 52 500 € par habitant (INSEE).">
   <meta property="og:url" content="https://le-francais-moyen.com/dette/">
   <meta property="og:image" content="https://le-francais-moyen.com/assets/img/og/dette.png">
   <link rel="icon" type="image/svg+xml" href="/assets/img/favicon.svg">
@@ -58,7 +58,7 @@
     "@context": "https://schema.org",
     "@type": "Article",
     "headline": "Horloge & compteur de la dette française en direct — Le Français Moyen",
-    "description": "Votre part de la dette publique en ce moment : 51 200 €. Compteur en direct : +4 800 €/seconde. 3 631 Md€ au total (T3 2026). Données officielles INSEE · Banque de France.",
+    "description": "Combien doit la France à cette seconde ? L'horloge de la dette publique tourne en direct : +4 832 € par seconde, 119,6 % du PIB, 52 500 € par habitant (INSEE).",
     "datePublished": "2026-05-07",
     "dateModified": "2026-12-24",
     "url": "https://le-francais-moyen.com/dette/",
@@ -227,13 +227,13 @@
       <nav style="font-size:.88rem;color:var(--muted);margin-bottom:16px"><a href="/" data-i18n="breadcrumb_home">Accueil</a> › <a href="/outils/" data-i18n="breadcrumb_tools">Outils</a> › <span data-i18n="breadcrumb_current">Compteur dette</span></nav>
       <div class="eyebrow" data-i18n="hero_eyebrow">En ce moment, en direct</div>
       <h1 style="font-size:clamp(1.6rem,3.5vw,2.4rem);margin:0 auto 4px;text-align:center" data-i18n="hero_h1">Horloge de la dette française en direct</h1>
-      <div style="font-size:.78rem;color:var(--muted);margin-bottom:8px">Mis à jour le 15/12/2026 — Source : <strong style="color:var(--text)">INSEE T3 2026</strong> · 3 631,2 Md€ au T3 2026 · 119,6 % du PIB</div>
+      <div style="font-size:.78rem;color:var(--muted);margin-bottom:8px">Mis à jour le 24/12/2026 — Source : <strong style="color:var(--text)">INSEE T3 2026</strong> · 3 631,2 Md€ au T3 2026 · 119,6 % du PIB</div>
       <div class="debt-counter" id="debtCounter">3 631 200 000 000 €</div>
       <div class="debt-unit" data-i18n="hero_unit">euros — mise à jour toutes les 100 ms</div>
 
       <div class="ticker-row">
         <div class="ticker-pill">
-          <div class="val" id="tickerPerCapita" style="color:var(--red)">51 200 €</div>
+          <div class="val" id="tickerPerCapita" style="color:var(--red)">52 500 €</div>
           <div class="lbl" data-i18n="pill_per_capita">par habitant</div>
         </div>
         <div class="ticker-pill">
@@ -319,7 +319,7 @@
           </div>
           <div style="display:flex;gap:10px;align-items:flex-start;font-size:.9rem">
             <span style="color:var(--red);font-size:1.1rem;flex-shrink:0">▸</span>
-            <span data-i18n="fact2">Chaque enfant qui naît en France hérite de <strong>51 200 € de dette publique</strong> à sa naissance.</span>
+            <span data-i18n="fact2">Chaque enfant qui naît en France hérite de <strong>52 500 € de dette publique</strong> à sa naissance.</span>
           </div>
           <div style="display:flex;gap:10px;align-items:flex-start;font-size:.9rem">
             <span style="color:var(--red);font-size:1.1rem;flex-shrink:0">▸</span>
@@ -639,7 +639,7 @@
             var p = document.getElementById('wPreviewCapita');
             var s = document.getElementById('wPreviewSince');
             if(c) c.textContent = fmtW(debt);
-            if(p) p.textContent = fmtW(Math.round(debt / 68400000));
+            if(p) p.textContent = fmtW(Math.round(debt / 69100000));
             if(s) s.textContent = fmtSince(since);
           }
           setInterval(tickPreview, 100);
@@ -737,7 +737,7 @@
 
       <!-- ── Simulateur interactif ──────────────────────────────── -->
       <div style="padding:32px 0 28px;border-top:1px solid var(--border)" id="simulateur">
-        <p style="font-size:.72rem;font-weight:800;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin:0 0 6px">Dette de la France par habitant : 51 200 € · compteur pédagogique basé sur le déficit 2025</p>
+        <p style="font-size:.72rem;font-weight:800;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin:0 0 6px">Dette de la France par habitant : 52 500 € · compteur pédagogique basé sur le déficit 2025</p>
         <h2 data-i18n="sim_h2" style="font-size:1.25rem;font-weight:900;color:var(--text);margin-bottom:6px">🎛️ Simulateur : et si on réduisait la dette ?</h2>
         <p data-i18n="sim_sub" style="font-size:.82rem;color:var(--muted);margin-bottom:20px">Ajustez les leviers et voyez l'impact sur la dette à 10 ans (projection indicative, toutes choses égales par ailleurs).</p>
 
@@ -1358,7 +1358,7 @@
   const REF_DEBT      = 3_631_200_000_000;  // dette T3 2026 — source INSEE T3 2026 (18/12/2026)
   const RATE_SEC      = 152.5e9 / (365.25*24*3600); // ~4 832 €/sec (déficit 2025 = 152,5 Md€, 5,1 % PIB)
   const INTEREST_SEC  = 64.7e9 / (365.25*24*3600); // ~2 050 €/sec (charge d'intérêts 2025 = 64,7 Md€, source FIPECO/AFT)
-  const POPULATION    = 68_400_000;
+  const POPULATION    = 69_100_000;
   const openTime      = Date.now();
 
   function currentDebt() {
@@ -1525,7 +1525,7 @@ fr:{
   kpi3_sub:'par habitant / salaire net médian',
   concrete_eyebrow:'Ce que ça signifie concrètement',
   fact1:'Les intérêts de la dette (<strong>64,7 Md€</strong> en 2025, <strong style="color:var(--red)">~77–78 Md€ estimés en 2026 (APU)</strong>) dépassent le budget de la Défense nationale (~50 Md€).',
-  fact2:'Chaque enfant qui naît en France hérite de <strong>51 200 € de dette publique</strong> à sa naissance.',
+  fact2:'Chaque enfant qui naît en France hérite de <strong>52 500 € de dette publique</strong> à sa naissance.',
   fact3:'Un choc durable de +1 point de taux ne se transmet pas immédiatement : selon l\'<strong>AFT</strong>, il ajouterait ~<strong>3,2 Md€ après 1 an</strong>, <strong>23,5 Md€ après 5 ans</strong> et <strong>33,5 Md€ après 9 ans</strong>, au fur et à mesure du refinancement du stock.',
   fact4:'Au rythme actuel des déficits, la dette atteindrait <strong>130 % du PIB en 2032</strong>.',
   sim_h2:'🎛️ Simulateur : et si on réduisait la dette ?',
@@ -1569,7 +1569,7 @@ en:{
   kpi3_sub:'per capita / median net wage',
   concrete_eyebrow:'What this means in practice',
   fact1:'Debt interest (<strong>€64.7bn</strong> in 2025, <strong style="color:var(--red)">~€78bn estimated for 2026 (APU)</strong>) exceeds the national defence budget (~€50bn).',
-  fact2:'Every child born in France inherits <strong>€50,600 of public debt</strong> at birth.',
+  fact2:'Every child born in France inherits <strong>€52,500 of public debt</strong> at birth.',
   fact3:'A permanent +1pp rate shock does not hit immediately: according to the <strong>AFT</strong>, it would add ~<strong>€3.2bn after 1 year</strong>, <strong>€23.5bn after 5 years</strong> and <strong>€33.5bn after 9 years</strong> as the debt stock is refinanced.',
   fact4:'At the current rate of deficits, debt would reach <strong>130% of GDP by 2032</strong>.',
   sim_h2:'🎛️ Simulator: what if we reduced the debt?',
@@ -1601,8 +1601,8 @@ function setLang(l){
     :'French Public Debt Live Clock & Counter | The Average French';
   var desc=document.querySelector('meta[name="description"]');
   if(desc)desc.setAttribute('content',l==='fr'
-    ?'Votre part de la dette publique en ce moment : 51 200 €. Compteur en direct : +4 800 €/seconde. 3 631 Md€ au total (T3 2026). Données officielles INSEE · Banque de France.'
-    :'French national debt live counter. +€4,800 per second, €3,461bn total (Q4 2025). Your share: €50,600. Official INSEE and Banque de France data.');
+    ?'Combien doit la France à cette seconde ? L\'horloge de la dette publique tourne en direct : +4 832 € par seconde, 119,6 % du PIB, 52 500 € par habitant (INSEE).'
+    :'French national debt live clock: +€4,832 per second, €3,631bn at Q3 2026 (119.6% of GDP), about €52,500 per person. Official INSEE data.');
 }
 setLang(lang);
 window.setLang=setLang;
